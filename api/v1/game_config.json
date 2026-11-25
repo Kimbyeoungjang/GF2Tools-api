@@ -13,8 +13,9 @@
     "text_version": null,
     "text_version_source": null
   },
-  "source_table_version": "1212770",
-  "bv_version": "1211079",
+  "data_revision": 8,
+  "source_table_version": "1216453",
+  "bv_version": "1214840",
   "counts": {
     "dolls": 67,
     "weapons": 194,
@@ -180,5 +181,13 @@
         "icon": "Icon_BulletHit_All"
       }
     ]
-  }
+  },
+  "reference_input": {
+    "schema": "gf2-raw-table-1",
+    "sha256": "21242df1792d9bf7de038960a0dd9c5cdf835b6b1e0f8299d0f68b1d02b5bcf0",
+    "files": 1986,
+    "bytes": 123714077
+  },
+  "reference_static_code_sha256": "913e7c7e0b6aa44993d777f125c75b182c78db1435746385fbb84d58a9488beb",
+  "content_sha256": "f6e03624bcde0d004f9af498d16bbd8ecaa855c9a3c7619aa36cae00d18c85d1"
 }

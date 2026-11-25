@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "data_version": "table.1212770",
+  "data_version": "table.1216453.8",
   "pages_assets": {
     "image_count": 832,
     "image_bytes": 48139808,
@@ -20,16 +20,16 @@
   "items": [
     {
       "type": "core_gzip",
-      "path": "bundles/core-data-table.1212770.json.gz",
-      "bytes": 225117,
-      "sha256": "5016f4c13f8545e4470da48a472eb9c76e0643c37bea9cb903952660c05e84aa",
+      "path": "bundles/core-data-table.1216453.8.json.gz",
+      "bytes": 350223,
+      "sha256": "f9818e4982dd07ba7c6a8e1d86e21e8735c70eabc8b76f810f6c8e800912e915",
       "recommended": true
     },
     {
       "type": "core_zip",
-      "path": "bundles/core-data-table.1212770.zip",
-      "bytes": 229450,
-      "sha256": "36b769581e72f5aafa9130e58cf3e0c0534aec26e909bab470f0da76f6a870be",
+      "path": "bundles/core-data-table.1216453.8.zip",
+      "bytes": 361733,
+      "sha256": "fbb819c29462de62d5035862bdf3ccbb637538eeb0fcd534f3319f1dee3b425f",
       "recommended": false
     }
   ]

@@ -1,7 +1,16 @@
 {
   "schema_version": 2,
-  "data_version": "table.1212770",
+  "data_version": "table.1216453.8",
+  "game_version": "3.0.5388",
+  "source_table_version": "1216453",
+  "bv_version": "1214840",
   "manifest": "api/v1/manifest.json",
-  "bulk": "bundles/core-data-table.1212770.json.gz",
-  "offline_package": true
+  "bulk": "bundles/core-data-table.1216453.8.json.gz",
+  "exporter_reference": {
+    "latest": "exporter-reference/latest.json",
+    "status": "approved",
+    "reference_sha256": "9ade73e743e74185d8de9fa71124e2a30235b18060c4dde0d309630d4d0aa3f2",
+    "source_table_version": "1216453",
+    "approval": "exporter-reference/approval.json"
+  }
 }

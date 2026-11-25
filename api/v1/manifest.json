@@ -1,102 +1,115 @@
 {
   "schema_version": 2,
-  "data_version": "table.1212770",
+  "data_version": "table.1216453.8",
   "game_version": "3.0.5388",
-  "source_table_version": "1212770",
-  "bv_version": "1211079",
-  "updated_at": "2026-11-19T02:45:19.720120Z",
+  "source_table_version": "1216453",
+  "bv_version": "1214840",
+  "reference_input": {
+    "schema": "gf2-raw-table-1",
+    "sha256": "21242df1792d9bf7de038960a0dd9c5cdf835b6b1e0f8299d0f68b1d02b5bcf0",
+    "files": 1986,
+    "bytes": 123714077
+  },
+  "content_sha256": "f6e03624bcde0d004f9af498d16bbd8ecaa855c9a3c7619aa36cae00d18c85d1",
+  "updated_at": "2026-11-25T13:04:28.306731Z",
   "recommended_sync": {
     "check": "latest.json",
     "manifest": "api/v1/manifest.json",
-    "bulk": "bundles/core-data-table.1212770.json.gz",
+    "bulk": "bundles/core-data-table.1216453.8.json.gz",
     "policy": "Download bulk data only when data_version changes; cache images locally by sha256."
   },
   "files": {
     "dolls": {
       "path": "dolls.json",
-      "sha256": "d153b6ffd30eeaf79b47043c68aa1eebe367daf4e7b12f5d2d5b505aaaecfa4c",
-      "bytes": 123808,
+      "sha256": "95133422d0d0a06c62043f343695aba7b63de63b72c7f6cacbdb88218af35585",
+      "bytes": 123853,
       "count": 67
+    },
+    "account_reference": {
+      "path": "account_reference.json",
+      "sha256": "0dd94c7664d416e47f43a507632228f68f04d780924005225c6fd36854a24494",
+      "bytes": 2097928,
+      "count": 8415
     },
     "weapons": {
       "path": "weapons.json",
-      "sha256": "acdce79e98f0cf7d4a8ac0cb8b9cff07d91f7ffd896ad937eb3512429f3da744",
+      "sha256": "87c4447c061a3be39f7b09d3694e57f203755bf9473e5f1833fecc371ffc40a1",
       "bytes": 144779,
       "count": 194
     },
     "remolding": {
       "path": "remolding.json",
-      "sha256": "b9a2bd718604faa35cf40cbfa0356cb324c63de751ab1507be131e76164b16d2",
+      "sha256": "e1c8dfb4467c3f1f88d6000c2fa248b031600df6b71d2907eb0de221d77d5d13",
       "bytes": 38609,
       "count": 141
     },
     "weapon_part_effects": {
       "path": "weapon_part_effects.json",
-      "sha256": "670cd1b34f9cf0b4ac676d130367451078d33009813fa47a72f83bfb5a1b712f",
+      "sha256": "a887ee1c6deb51b48b7209958f23738db2ef7ddca6117eb9dad346e483744f5a",
       "bytes": 2251,
       "count": 16
     },
     "weapon_part_power_map": {
       "path": "weapon_part_power_map.json",
-      "sha256": "07c620d2d81c2ec621374323a08bf7b85e9b744e491b2837cf8fdd2ac62046a4",
+      "sha256": "ddd745bd449c8f40aefdf0761085a7762f9f60949118285fae94cb732aaa465a",
       "bytes": 3875,
       "count": 33
     },
     "weapon_part_types": {
       "path": "weapon_part_types.json",
-      "sha256": "23220725d4fb82de25afdfbd0ff2d05d1c9d9d7065e6e2e133bdcc93575364ff",
+      "sha256": "8753306437cc3dd8c93bad9f97b8beef1779e035b119e9ac3badfc74803cc336",
       "bytes": 9220,
       "count": 37
     },
     "item_ranks": {
       "path": "item_ranks.json",
-      "sha256": "84f9a75265ddf35236b149c2b5da7bd359d5ac70d7ae6f7ec58e35c639192143",
+      "sha256": "3b5945d60ff56abcf8e974f65cba90df52a38a49bc000d9ff1e122f7f2701851",
       "bytes": 469,
       "count": 4
     },
     "unclassified_polarity_plans": {
       "path": "unclassified_polarity_plans.json",
-      "sha256": "c52ef731557102e35f6604cd9f040684f28c49a8224b9f87102a9513ec581d99",
+      "sha256": "e18e36c640d695d629bb006cdbe72c2deae6b7700086f1bc740473915f26f5ed",
       "bytes": 547,
       "count": 6
     },
     "common_keys": {
       "path": "common_keys.json",
-      "sha256": "1879c161e8f3f523380a9c87b05ec1b9044cecc6873b719a0d81c105e9d3b41e",
+      "sha256": "ffe3fd2fbf11bf741b66e355d9f9a80b5e86c7efe865d5378392ea4aaf79f13f",
       "bytes": 104333,
       "count": 158
     },
     "unique_keys": {
       "path": "unique_keys.json",
-      "sha256": "d1e1ad3f31eec38b4886975fa97d5ba002679bdb53e55ed9ccead8617fb2e2ce",
+      "sha256": "e00f2ee905d2367fcbdbb0af787b7072fbde64b9d11b16bcde66c9e24d417c1d",
       "bytes": 338447,
       "count": 402
     },
     "expansion_keys": {
       "path": "expansion_keys.json",
-      "sha256": "aa016a30b470d3216ec9235855736d7e925d8517ef63043fc69567cb46aaaaa4",
+      "sha256": "8814860f09b08245f0b9ad4f0a444e24bd550d0b6372da729248a47c605500a9",
       "bytes": 73534,
       "count": 50
     },
     "combined_keys": {
       "path": "combined_keys.json",
-      "sha256": "2e248f170ec06db3d53f06403e58900b161da22e1cf25e9796f5426b1e6a307d",
+      "sha256": "f5c65890949c7e428b18f0d27a1cc62ffd0e9cbce4e34b718de16986d90be6ee",
       "bytes": 38019,
       "count": 65
     },
     "game_config": {
       "path": "game_config.json",
-      "sha256": "6c5d2b28115a4fc818f982df3555fb81bcca8eb91951078b07602f96ac3582a6",
-      "bytes": 4782
+      "sha256": "ed2ebe9ea66861f4b16bdb0e1b4c5e7aac14fd722d58f3eb7d21507ad26ba21b",
+      "bytes": 5179
     },
     "game_version": {
       "path": "game_version.json",
-      "sha256": "bd8f4ed33f7c3d93b079904abeb5ea4155ece273e6f026018fb064f054deeb43",
+      "sha256": "9e8916fd7b4ef15f7f1ba95fb65fc94c91a63fc3814e7da5fa0b6ba10c11372d",
       "bytes": 560
     },
     "images": {
       "path": "images.json",
-      "sha256": "525b5c98b63d1822c079f542e3f33fa7e97c75c79916c046248e03d72d912d94",
+      "sha256": "aae2fc7e1a54ee8439277b4d335477c59aea0579fd078d4722410f84295f0449",
       "bytes": 968880,
       "count": 832
     },
@@ -113,25 +126,33 @@
     },
     "bundles": {
       "path": "bundles.json",
-      "sha256": "a8db33837a2991618e64e3d65d380cc2cea6788e8791513abb2e280e5df3110d",
-      "bytes": 1274,
+      "sha256": "72f7a3615909cf0f5e527fdef5182b2cbfbbe5d0ef82972f1638d5c67535f941",
+      "bytes": 1280,
       "count": 2
     }
   },
   "bundles": {
     "core_gzip": {
       "type": "core_gzip",
-      "path": "bundles/core-data-table.1212770.json.gz",
-      "bytes": 225117,
-      "sha256": "5016f4c13f8545e4470da48a472eb9c76e0643c37bea9cb903952660c05e84aa",
+      "path": "bundles/core-data-table.1216453.8.json.gz",
+      "bytes": 350223,
+      "sha256": "f9818e4982dd07ba7c6a8e1d86e21e8735c70eabc8b76f810f6c8e800912e915",
       "recommended": true
     },
     "core_zip": {
       "type": "core_zip",
-      "path": "bundles/core-data-table.1212770.zip",
-      "bytes": 229450,
-      "sha256": "36b769581e72f5aafa9130e58cf3e0c0534aec26e909bab470f0da76f6a870be",
+      "path": "bundles/core-data-table.1216453.8.zip",
+      "bytes": 361733,
+      "sha256": "fbb819c29462de62d5035862bdf3ccbb637538eeb0fcd534f3319f1dee3b425f",
       "recommended": false
     }
-  }
+  },
+  "exporter_reference": {
+    "latest": "exporter-reference/latest.json",
+    "status": "approved",
+    "reference_sha256": "9ade73e743e74185d8de9fa71124e2a30235b18060c4dde0d309630d4d0aa3f2",
+    "source_table_version": "1216453",
+    "approval": "exporter-reference/approval.json"
+  },
+  "exporter_reference_archive": "exporter-reference/"
 }

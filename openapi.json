@@ -1,1 +1,1615 @@
-{"openapi":"3.0.3","info":{"title":"GFL2 Static Data API","version":"table.1168918","description":"Girls' Frontline 2 read-only static data for GitHub Pages. This exported OpenAPI document intentionally excludes localhost-only search/management routes."},"servers":[{"url":"./","description":"GitHub Pages static API"}],"tags":[{"name":"정적 API","description":"GitHub Pages에서 제공되는 JSON endpoint"},{"name":"번들","description":"압축 데이터 번들"},{"name":"이미지","description":"이미지 조회"}],"paths":{"/api/v1/manifest.json":{"get":{"tags":["정적 API"],"summary":"Manifest","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/dolls.json":{"get":{"tags":["정적 API"],"summary":"인형 데이터","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/weapons.json":{"get":{"tags":["정적 API"],"summary":"무기 데이터","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/unique_keys.json":{"get":{"tags":["정적 API"],"summary":"고유키","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/common_keys.json":{"get":{"tags":["정적 API"],"summary":"공용키","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/expansion_keys.json":{"get":{"tags":["정적 API"],"summary":"도약키","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/combined_keys.json":{"get":{"tags":["정적 API"],"summary":"결합키","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/remolding.json":{"get":{"tags":["정적 API"],"summary":"리몰딩 속성","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/weapon_part_effects.json":{"get":{"tags":["정적 API"],"summary":"무기 파츠 효과","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/weapon_part_power_map.json":{"get":{"tags":["정적 API"],"summary":"무기 파츠 효과 매핑","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/weapon_part_types.json":{"get":{"tags":["정적 API"],"summary":"무기 파츠 타입","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/item_ranks.json":{"get":{"tags":["정적 API"],"summary":"아이템 등급","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/unclassified_polarity_plans.json":{"get":{"tags":["정적 API"],"summary":"미분류 ModPolarityPlan","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/game_config.json":{"get":{"tags":["정적 API"],"summary":"게임 설정","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/game_version.json":{"get":{"tags":["정적 API"],"summary":"게임 버전","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/images.json":{"get":{"tags":["정적 API"],"summary":"이미지 인덱스","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/image_catalog.json":{"get":{"tags":["정적 API"],"summary":"이미지 메타데이터","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/asset_coverage.json":{"get":{"tags":["정적 API"],"summary":"이미지 연결 현황","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/bundles.json":{"get":{"tags":["정적 API"],"summary":"번들 정보","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/bundles/core-data-table.1168918.json.gz":{"get":{"tags":["번들"],"summary":"권장: 핵심 데이터 gzip 1회 동기화","responses":{"200":{"description":"gzip","content":{"application/gzip":{}}}}}},"/api/v1/bundles/core-data-table.1168918.zip":{"get":{"tags":["번들"],"summary":"핵심 데이터 ZIP 호환본","responses":{"200":{"description":"zip","content":{"application/zip":{}}}}}}}}
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "GFL2 Static Data API",
+    "version": "table.1216453.8",
+    "description": "Girls' Frontline 2 읽기 전용 정적 데이터 API."
+  },
+  "servers": [
+    {
+      "url": "./",
+      "description": "현재 API"
+    }
+  ],
+  "tags": [
+    {
+      "name": "정적 API",
+      "description": "GitHub Pages에서 제공되는 JSON endpoint"
+    },
+    {
+      "name": "번들",
+      "description": "압축 데이터 번들"
+    },
+    {
+      "name": "로컬 REST",
+      "description": "로컬 서버의 검색·상세 조회"
+    },
+    {
+      "name": "이미지",
+      "description": "이미지 조회"
+    },
+    {
+      "name": "로컬 관리",
+      "description": "가져오기와 배포 파일 생성"
+    }
+  ],
+  "paths": {
+    "/api/v1/account_reference.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "계정 계산용 정적 기준 데이터",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/manifest.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "Manifest",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dolls.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "인형 데이터",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapons.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "무기 데이터",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/unique_keys.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "고유키",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/common_keys.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "공용키",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/expansion_keys.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "도약키",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/combined_keys.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "결합키",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/remolding.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "리몰딩 속성",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_effects.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "무기 파츠 효과",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_power_map.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "무기 파츠 효과 매핑",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_types.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "무기 파츠 타입",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/item_ranks.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "아이템 등급",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/unclassified_polarity_plans.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "미분류 ModPolarityPlan",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/game_config.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "게임 설정",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/game_version.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "게임 버전",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/images.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "이미지 인덱스",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/image_catalog.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "이미지 메타데이터",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/asset_coverage.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "이미지 연결 현황",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "번들 정보",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/core-data-table.1216453.8.json.gz": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "권장: 핵심 데이터 gzip 1회 동기화",
+        "responses": {
+          "200": {
+            "description": "gzip",
+            "content": {
+              "application/gzip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/core-data-table.1216453.8.zip": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "핵심 데이터 ZIP 호환본",
+        "responses": {
+          "200": {
+            "description": "zip",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dolls": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "인형 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dolls/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "인형 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1001"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/weapons": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "무기 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapons/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "무기 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "10001"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/remolding": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "리몰딩 속성 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/remolding/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "리몰딩 속성 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_effects": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "무기 파츠 효과 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_effects/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "무기 파츠 효과 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_power_map": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "무기 파츠 효과 매핑 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_power_map/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "무기 파츠 효과 매핑 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_types": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "무기 파츠 타입 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_types/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "무기 파츠 타입 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/item_ranks": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "아이템 등급 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/item_ranks/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "아이템 등급 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/unclassified_polarity_plans": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "미분류 ModPolarityPlan 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/unclassified_polarity_plans/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "미분류 ModPolarityPlan 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/unique_keys": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "고유키 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/unique_keys/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "고유키 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/common_keys": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "공용키 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/common_keys/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "공용키 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/expansion_keys": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "도약키 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/expansion_keys/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "도약키 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/combined_keys": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "결합키 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 100,
+              "maximum": 500
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "검색 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/combined_keys/{id}": {
+      "get": {
+        "tags": [
+          "로컬 REST"
+        ],
+        "summary": "결합키 상세",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "항목"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/api/v1/images": {
+      "get": {
+        "tags": [
+          "이미지",
+          "로컬 REST"
+        ],
+        "summary": "이미지 검색",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "category",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "portraits",
+                "gacha",
+                "fullbody",
+                "skins",
+                "weapons",
+                "icons",
+                "backgrounds",
+                "misc"
+              ]
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "이미지 목록",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/images/{category}/{key}": {
+      "get": {
+        "tags": [
+          "이미지",
+          "로컬 REST"
+        ],
+        "summary": "이미지 바이너리",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "category",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "portraits"
+          },
+          {
+            "name": "key",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Avatar_Bust_CharolicSR"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "이미지"
+          },
+          "404": {
+            "description": "없음"
+          }
+        }
+      }
+    },
+    "/_local/import": {
+      "post": {
+        "tags": [
+          "로컬 관리"
+        ],
+        "summary": "Unpacker 데이터 가져오기",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "X-GFL2-Local",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "source"
+                ],
+                "properties": {
+                  "source": {
+                    "type": "string"
+                  },
+                  "image_profile": {
+                    "type": "string",
+                    "enum": [
+                      "compact",
+                      "balanced",
+                      "quality",
+                      "passthrough"
+                    ],
+                    "default": "balanced"
+                  },
+                  "workers": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 32,
+                    "default": 0
+                  },
+                  "webp_method": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 6,
+                    "default": 4
+                  },
+                  "build_exported": {
+                    "type": "boolean",
+                    "default": false
+                  },
+                  "build_offline": {
+                    "type": "boolean",
+                    "default": false
+                  },
+                  "build_release_bundles": {
+                    "type": "boolean",
+                    "default": false
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Import 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/_local/build-export": {
+      "post": {
+        "tags": [
+          "로컬 관리"
+        ],
+        "summary": "Pages 파일 생성",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "X-GFL2-Local",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "빌드 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/_local/build-offline": {
+      "post": {
+        "tags": [
+          "로컬 관리"
+        ],
+        "summary": "오프라인 ZIP 생성",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "X-GFL2-Local",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "빌드 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/_local/build-release-bundles": {
+      "post": {
+        "tags": [
+          "로컬 관리"
+        ],
+        "summary": "이미지 번들 생성",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "X-GFL2-Local",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "빌드 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/_local/open-folder": {
+      "post": {
+        "tags": [
+          "로컬 관리"
+        ],
+        "summary": "출력 폴더 열기",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "X-GFL2-Local",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "target": {
+                    "type": "string",
+                    "enum": [
+                      "project",
+                      "site",
+                      "exported",
+                      "gf2tools_packages",
+                      "release_bundles"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "빌드 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/_local/shutdown": {
+      "post": {
+        "tags": [
+          "로컬 관리"
+        ],
+        "summary": "로컬 서버 종료",
+        "x-local-only": true,
+        "parameters": [
+          {
+            "name": "X-GFL2-Local",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "빌드 결과",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/_local/runtime": {
+      "get": {
+        "tags": [
+          "로컬 관리"
+        ],
+        "summary": "환경 상태",
+        "x-local-only": true,
+        "responses": {
+          "200": {
+            "description": "환경 상태",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

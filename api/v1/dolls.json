@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_table_version": "1212770",
+  "source_table_version": "1216453",
   "count": 67,
   "items": [
     {
@@ -2301,7 +2301,7 @@
       "profile_tid": 561034,
       "profile_ko": "사이버 미디어의 배우 인형에서 그리폰의 전술인형, 그리고 B.R.I.E.F.의 현상금 사냥꾼까지, 자아를 찾아가는 연극 속에서, 이글레타는 탐구의 발걸음을 멈춘 적이 없습니다. 어떤 어려운 연극을 마주하더라도, 자기주장 강한 그녀는 언제나 침착하고 믿음직한 역할을 훌륭히 소화해 냅니다.\n“비록 더 이상 스포트라이트 아래에 있지는 않지만, 전 여전히 스스로를 배우라고 생각해요. 단지 전 세계가 저의 무대일 뿐이죠.”",
       "intro_tid": 561136,
-      "intro_ko": "이글레타. 한때는 배우였고, 지금은 탐험가예요. 지휘관, 이번에는 저도 지휘관과 함께 이 미지의 세계에 맞서고 싶어요.",
+      "intro_ko": "이글레타. 한때는 배우였고, 지금은 탐험가예요.\n지휘관님, 이번엔 저도 지휘관님과 함께 이 미지의 세계에 맞서고 싶어요.",
       "get_show_path": "GunGet/EaglettaSSR01_GunGetShow",
       "assets": {
         "portrait": "assets/portraits/Avatar_Bust_EaglettaSSR--92b3ffde3e.webp",
@@ -2336,7 +2336,7 @@
       "profile_tid": 561035,
       "profile_ko": "상냥하고 친근한 전술인형. 전투보다는 속 깊은 동생 역할에 더 능숙해 보이며, 모두의 고민을 들어 주고 위로해 줍니다. 그리폰을 떠나 홀로 수련하며 보낸 여러 해 동안, 그녀는 말재주와 통찰력을 무기로 삼게 되었습니다. 위기에 처한 지휘관을 돕기 위해서라면 어떤 대가도 마다하지 않고, 앞날을 알 수 없는 여정에 교섭가로 나섭니다. 한층 성숙하고 강인해진 세실리아는, 혼란스러운 상황에서도 재회할 희망을 반드시 찾아낼 수 있다고 믿습니다.",
       "intro_tid": 561138,
-      "intro_ko": "지휘관! 무사하셔서 정말 다행이에요. 흑...... 앞으로는 제가 꼭 지휘관을 잘 지켜 드릴게요.",
+      "intro_ko": "지휘관님! 무사하셔서 정말 다행이에요. 흑……\n앞으로는 제가 꼭 지휘관님을 잘 지켜 드릴게요.",
       "get_show_path": "GunGet/CeciliaSSR01_GunGetShow",
       "assets": {
         "portrait": "assets/portraits/Avatar_Bust_CeciliaSSR--0f03cdd65a.webp",
@@ -2371,7 +2371,7 @@
       "profile_tid": 582222,
       "profile_ko": "냉정하고 엄격한 철혈의 메이드장으로, 과거 철혈에서 마인드맵 엘더브레인 엘리사의 바로 아래에 군림하던 존재. 당신의 구원과 회유로 철혈을 이끌고 그리폰에 합류했으며, 그때부터 당신의 가장 충성스럽고 강력한 메이드가 되었습니다.\n“주인님, 주변에 재활용 불가능한 쓰레기가 점점 늘어나는 것 같군요, 제가 치워 드릴까요? ...후훗, 농담이옵니다.”",
       "intro_tid": 582223,
-      "intro_ko": "오래 기다리셨사옵니다, 주인님. 에이전트, 다시금 주인님의 부름에 화답하옵니다.",
+      "intro_ko": "오래 기다리셨사옵니다, 주인님.\n에이전트, 다시금 주인님의 부름에 화답하옵니다.",
       "get_show_path": "GunGet/AgentSSR01_GunGetShow",
       "assets": {
         "portrait": "assets/portraits/Avatar_Bust_AgentSSR--eec97ec9b3.webp",
@@ -2406,7 +2406,7 @@
       "profile_tid": 582226,
       "profile_ko": "철혈에게서 ‘도플갱어’의 소체를 얻은 후, 콜펜은 강력한 힘을 가지게 되었습니다. 비록 전장에서는 훨씬 더 공격적으로 변했지만, 그렇다고 해서 그녀가 증오에 물들었다는 뜻은 아닙니다. 동료들과 부상자들의 눈에 콜펜은 여전히 배려심 깊은 의료 인형이죠.\n“지휘관님의 적에게는 봐주지 않을 거예요.”",
       "intro_tid": 582227,
-      "intro_ko": "와아, 지휘관님이시네요~ 안심하세요, 이제 콜펜의 마음은 전~부 지휘관님의 것이니까요~",
+      "intro_ko": "어라? 지휘관님이시네요~? 걱정 마세요.\n지금 저 콜펜은, 몸도 마음도 완·전·히! 지휘관님이랑 같이 있으니까요~!",
       "get_show_path": "GunGet/ColphneDoppelgaengerSSR01_GunGetShow",
       "assets": {
         "portrait": "assets/portraits/Avatar_Bust_ColphneDoppelgaengerSSR--af3ad49324.webp",
