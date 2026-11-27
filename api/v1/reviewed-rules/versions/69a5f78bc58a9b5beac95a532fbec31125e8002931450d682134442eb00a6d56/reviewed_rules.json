@@ -1,0 +1,1537 @@
+{
+  "candidates": {
+    "common_key_overlay": {
+      "901044:1": {
+        "basis": "screen_corroborated_overlay_candidate",
+        "guards": [
+          "b50e19a2ba3cf58e49854590bb5ff91eaadd3ae1bea55ad17ac1b4df31e032d3"
+        ],
+        "observed": false,
+        "overlay_raw": {
+          "10": 50,
+          "29": 50,
+          "9": 5
+        },
+        "pairs": [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            29,
+            10
+          ]
+        ]
+      },
+      "901044:10": {
+        "basis": "screen_corroborated_overlay_candidate",
+        "guards": [
+          "2787cc42ec3a8ea2dcf86d5bc67deac8ed2e0a85d76370ff43288f8c9ba12735"
+        ],
+        "observed": false,
+        "overlay_raw": {
+          "10": 50,
+          "29": 50,
+          "9": 50
+        },
+        "pairs": [
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            29,
+            10
+          ]
+        ]
+      },
+      "901070:10": {
+        "basis": "screen_corroborated_overlay_candidate",
+        "guards": [
+          "8609b716fc70f7dd61baefdcbb94a436418858ffcf2b71be22c1763081db602e"
+        ],
+        "observed": false,
+        "overlay_raw": {
+          "10": 50,
+          "29": 50,
+          "9": 50
+        },
+        "pairs": [
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            29,
+            10
+          ]
+        ]
+      }
+    },
+    "special_initial_stage": {
+      "2211401": {
+        "basis": "controlled_transition_first_stage_candidate",
+        "guards": [
+          "7e0b268201cb6816f6308c4d553411f60529a17b120e7f34082faa3380606b60"
+        ],
+        "observed": false,
+        "stage": 1
+      },
+      "2211506": {
+        "basis": "screen_matched_first_stage_candidate",
+        "guards": [
+          "15f2ad0b982429e6af084a703a384a989af352b8ffb69f349e2d3f8999236a67"
+        ],
+        "observed": false,
+        "stage": 1
+      },
+      "2211404": {
+        "basis": "controlled_transition_first_stage_candidate",
+        "stage": 1,
+        "observed": false,
+        "guards": [
+          "d2a6693c60082528ae86b6a6770e3636b84aa73d3fd2bd0506358d75ba4a59bb"
+        ]
+      }
+    }
+  },
+  "display": {
+    "key": {
+      "200105": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 시작 시, 필드에 <color=#3487e0>불덩이</color> 효과를 가진 적 유닛이 있을 경우 <color=#3487e0>화끈한 공세Ⅱ</color> 효과를 <color=#f26c1c>2턴 간</color> 얻는다.",
+        "description_sha256": "087a5f551f575f680647ee5bcb34d9d65b1c3a7f9e7070dfe3f1ce8005246278"
+      },
+      "200801": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "대상이 <color=#3487e0>추모 예언</color> 보유 시, 액티브 공격 전에 <color=#3487e0>방어 감소Ⅱ</color> 효과를 부여한다.",
+        "description_sha256": "000c2649748d0a752b7b4ac719d4a4bbbc79ab7a1cda052ed601750f9d143332"
+      },
+      "200802": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>통찰</color> 보유 시, 액티브 스킬 <color=#3487e0>아리엘</color>과 <color=#3487e0>관통의 함</color>의 사거리 <color=#f26c1c>+1칸</color>.",
+        "description_sha256": "31469a4d0ed300c1313b3f99ec68278371bbf0d448ea8962fd3d5fbb776c0ce4"
+      },
+      "200803": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>통찰</color> 효과를 가지고 있고, 자신 근처에 엄폐물이 있을 경우, 받는 범위 피해 <color=#f26c1c>-20%</color>.",
+        "description_sha256": "eb5707ec6c7aa67e1ce73917bd7e4ec56444e28534cfdee22b1c62714ec4d563"
+      },
+      "200804": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>추모 예언</color> 표식을 가진 대상을 처치할 경우, <color=#3487e0>공격 상승Ⅰ</color> 및 <color=#3487e0>피해 상승Ⅰ</color> 효과를 <color=#f26c1c>1턴 간</color> 얻는다.",
+        "description_sha256": "fec8182a428cd16e86cb26a5483dc11a00a5c8e02a3a9c200c39c7741ab89c3d"
+      },
+      "200805": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>추모 예언</color> 표식을 가진 대상을 처치할 경우 추가로 리몰딩 지수를 <color=#f26c1c>1점</color> 얻는다.",
+        "description_sha256": "33b72a1c187b8b6f5f35542a5c3be81b806fa9324e973f3cdc0223490b76f04f"
+      },
+      "200806": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>통찰</color> 보유 시, 적이 가하는 위치 변경 효과에 면역이 된다.",
+        "description_sha256": "cd6515a03b8b8eb87a581777b43d0a686e20e50c1afa8c666c47161b53b82ff6"
+      },
+      "200901": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>긴급 구호</color>가 대상에게 <color=#3487e0>방어 상승Ⅰ</color>, <color=#3487e0>엄호</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "9f765085b1bf5a9d6d8483e4c9e7e88441fe719c5fbe947a0337c19d3ca36042"
+      },
+      "200902": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "아군 유닛이 공격을 받아 안정 붕괴될 경우, 자신은 <color=#3487e0>이동 상승Ⅱ</color> 효과를 <color=#f26c1c>1턴 간</color> 얻는다.",
+        "description_sha256": "115418604ee7cbd5c88af586a1c8d554f0d9e3b821f513d1f620d64f0398888f"
+      },
+      "201301": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>통전</color> 효과를 보유하지만 <color=#3487e0>마비</color> 상태에 면역인 적을 공격할 경우, 방어력을 <color=#f26c1c>15%</color> 무시한다.",
+        "description_sha256": "10464fc94bbff9bed16d8d18aaeab1b744073fbe482caae69bd66619a9ede9a2"
+      },
+      "201303": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>통전</color> 효과를 부여할 때, 대상이 가진 버프 하나를 무작위 디버프로 바꾼다.",
+        "description_sha256": "dc6b425bfe1fa52d50b5eb8818e081ce351ce92da9755266adc643bbf0bb4117"
+      },
+      "201304": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>도약 추격</color> 사용 후, 자신 <color=#f26c1c>주위 반경 5칸 이내</color>의 가장 가까운 적 <color=#f26c1c>2기</color>에게 <color=#3487e0>통전</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다.",
+        "description_sha256": "9292daf447564cdc5bde27ffd42264a7dfc7e4ad1c8960d552291795475cd97f"
+      },
+      "201306": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "공격받은 후 안정 붕괴 상태일 경우, <color=#f26c1c>주위 반경 5칸 이내</color>의 모든 적에게 <color=#3487e0>마비</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다. 전투마다 최대 <color=#f26c1c>1회</color> 발동.",
+        "description_sha256": "96d27380a434dc33d27e6600eee1ba9077eddec516f57af117cbfb141fac2019"
+      },
+      "201503": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신 <color=#f26c1c>주위 반경 6칸 이내</color>에 아군 유닛이 없을 경우 행동 종료 시 <color=#3487e0>일회용 보호막</color> 효과를 <color=#f26c1c>1스택</color> 얻는다.",
+        "description_sha256": "6971454ac6b001ea32edc85fbc72b0ac5a9a115b47ac7d7ebeb7ef2d857c3e61"
+      },
+      "201701": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "대상을 안정 붕괴시킬 경우, <color=#3487e0>방어 감소Ⅰ</color>, <color=#3487e0>공격 감소Ⅰ</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "ff785c9410b4c372725ca13fb336bf8922caaa71d8f4be2d72588beba85035df"
+      },
+      "201702": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>완벽 엄호</color> 사용 시, 동시에 <color=#3487e0>공격 상승Ⅰ</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "ca45ec8062f841a64f715562efc472f1a2eeb6fad45f3ecb9aa24f5ae6b92f97"
+      },
+      "201704": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>강력 제압</color> 사용 시, 대상을 안정 붕괴시킬 경우, <color=#3487e0>도발</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "30770f2863b6a5cb7fc5e025b5fff805a6f7791915fd2a4a17c71dee4cca66c3"
+      },
+      "201705": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신이 <color=#3487e0>엄호</color> 보유 시, 받는 범위 피해 <color=#f26c1c>-20%</color>.",
+        "description_sha256": "44c69f9e29f78e3c6fd0e09ed95bc36092895ba70dabcc3753e2303c44cc4258"
+      },
+      "202102": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "공격 전에 이동력이 남은 경우, 행동 종료 시 <color=#3487e0>이동 상승Ⅱ</color> 효과를 <color=#f26c1c>1턴 간</color> 얻는다.",
+        "description_sha256": "8436b458c144e53cd3a7a38db861d071f55441403d79e636e84d14f2e53d5724"
+      },
+      "202202": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "사거리 안의 적이 <color=#3487e0>불덩이</color> 효과를 받을 때, 그 대상에게 <color=#3487e0>긴급 지원</color>을 <color=#f26c1c>1회</color> 가하여 공격력 <color=#f26c1c>80%</color> 물리 피해와 안정 피해 <color=#f26c1c>2점</color>을 준다. 턴당 최대 <color=#f26c1c>3회</color> 적용.",
+        "description_sha256": "fed74cbce2d2c993e300588f5b348b43f9b16af39ed5d382e185c081a53caeee"
+      },
+      "202203": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 시작 시 필드에 <color=#3487e0>불덩이</color> 효과를 가진 적이 존재할 경우 자신은 <color=#3487e0>화끈한 공세Ⅱ</color> 효과를 <color=#f26c1c>1턴 간</color> 얻는다.",
+        "description_sha256": "e2585c710bfb955ba64556420f909ccbc8a00ce8db8870a73888eb2e74643444"
+      },
+      "202204": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>완벽한 고음 처리</color> 사용 시, 대상이 <color=#3487e0>불덩이</color> 효과를 가진 경우 공격 전 <color=#3487e0>화끈한 공세Ⅱ</color> 효과를 <color=#f26c1c>2턴 간</color> 얻는다.",
+        "description_sha256": "0a91ee75bd2987ba6017eb795dcb7015b06965fb10692499e5308875452d39ac"
+      },
+      "202205": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>그루브 피버</color> 사용 시, 대상을 처치한 경우 <color=#3487e0>포커싱</color> 효과를 <color=#f26c1c>1스택</color> 얻는다.",
+        "description_sha256": "a78e557973b99f09162b92881bb2a19a76916f09814a19fb0dfad40bef48528d"
+      },
+      "202206": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>불덩이</color> 효과를 가진 대상을 공격한 후 자신의 최대 체력 <color=#f26c1c>20%</color>를 회복한다.",
+        "description_sha256": "024608a780cc2b43230253acba7a92d98c665798ac4ec6391f1b99db50beb07f"
+      },
+      "202301": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "넘친 <color=#3487e0>한빙의 축복</color> 1스택마다 액티브 스킬 <color=#3487e0>용사 수칙</color>의 치명률 <color=#f26c1c>+5%</color>, 최대 <color=#f26c1c>+30%</color>.",
+        "description_sha256": "c3126f086d291b03e20abd68f19890b468f822b3eae8c8cdee1cde9a49d66243"
+      },
+      "202303": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬로 빙결계 타일 생성 시 범위에 이미 빙결계 타일이 존재할 경우, 타일 반응을 일으켜 적 발밑의 타일을 제거하고 버프를 <color=#f26c1c>하나</color> 정화한다. 제거한 타일 <color=#f26c1c>1칸</color>마다 <color=#3487e0>한빙의 축복</color> 효과를 <color=#f26c1c>1스택</color> 얻는다. 최대 <color=#f26c1c>3스택</color> 획득 가능.",
+        "description_sha256": "7712c28ea6fd0df77b6f05c1a98c2dec44034961a66af262822c80998f1dcd5a"
+      },
+      "202304": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>동장군의 허락</color> 사용 후 대상을 안정 붕괴시킬 경우, <color=#3487e0>방어 감소Ⅱ</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "340d529f914015d19da564ecc8844e6eb98247ff97aa52323889665fb567149e"
+      },
+      "202305": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>혹한 영역</color> 보유 시, 이동 디버프를 받지 않는다.",
+        "description_sha256": "460fa4ae01299c1dc6bc41dd9c6c2177fd6343c23db22094902d49fc9641cc1c"
+      },
+      "202402": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>행동 지원</color>의 사거리 <color=#f26c1c>+2칸</color>.",
+        "description_sha256": "cf4248ab59bccaf25fa1c28b5af353802544028aaf75b918902cb98704bda292"
+      },
+      "202501": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>추가 행동</color> 시, 이동력 <color=#f26c1c>+1칸</color>.",
+        "description_sha256": "a6735a83960ca46f4d9afbb13fb57941f240f5a9b453e6aeaf7ce180baf7989f"
+      },
+      "202502": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>블랙홀 반전</color> 사용 시 대상에게 <color=#3487e0>정체</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "a654decdf3340ba79f328f31098fb15c20683c8cc23f1f74ae0c5522021016bd"
+      },
+      "202503": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>추가 행동</color> 시, <color=#3487e0>공격 상승Ⅱ</color>, <color=#3487e0>피해 상승Ⅱ</color> 효과를 <color=#f26c1c>1턴 간</color> 얻는다.",
+        "description_sha256": "cbe80ccd767abda40b455ab3d5bbc87dd48fc29bc1c7a946d1042e8cff77850e"
+      },
+      "202504": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>초신성 격돌</color> 사용 시, 자신이 공격하기 전에 아군 유닛이 <color=#3487e0>지원 공격</color>을 한 경우 대상에게 <color=#3487e0>기절</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "5d0570855fa935216884dbf93299829f5db3f4677a715e98e04f838107978aa5"
+      },
+      "202703": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "지원 상태일 때, 아군 유닛이 공격하기 전에 대상에게 <color=#3487e0>방어 감소Ⅱ</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "94a86d6782d738f183d9280b5bd45ee7cdc86ba62faaba4f0884e837187125ec"
+      },
+      "202705": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>공동궤도</color> 사용 시, 약점 공격일 경우 <color=#3487e0>화끈한 공세Ⅱ</color> 효과를 <color=#f26c1c>2턴 간</color> 얻는다.",
+        "description_sha256": "ffda48a2aadbf00462f78d6551f22ad5cd0a546e401afc9387b2d6dd0df25bce"
+      },
+      "202802": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신 <color=#f26c1c>주위 반경 7칸 이내</color>의 아군 유닛이 피해를 받고 안정 붕괴 상태가 되면 자신의 <color=#3487e0>온열 회복</color> 효과를 소모해 그 아군에게 <color=#3487e0>온열 회복</color> 효과를 부여한다.",
+        "description_sha256": "c7d4ef20795b15f4c884f89ec6f6d79768fda0e9bbc1d5b764db34d62534d80a"
+      },
+      "202803": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>온열 회복</color> 효과 발동 시 공격자의 무작위 버프를 <color=#f26c1c>1개</color> 정화한다. <color=#3487e0>온열 회복</color> 효과를 발동하기 전에 자신의 디버프를 <color=#f26c1c>2개</color> 정화한다.",
+        "description_sha256": "e34b5f75227ba5fd932de09ae7385aaa7431dbbd8910ac0d3424bebb1c860e85"
+      },
+      "202805": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브로 아군을 치료할 때 대상의 디버프를 <color=#f26c1c>1개</color> 정화한다. <color=#3487e0>온열 회복</color> 효과를 가진 대상에겐 추가로 <color=#f26c1c>1개</color> 더 정화한다.",
+        "description_sha256": "8c7f386a99b9b37fcd6fa39659f0bfe9dd2bc8fbd7efb6d4ed9d2cc22ab5a1e0"
+      },
+      "202806": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브로 아군을 치료할 때 대상이 <color=#3487e0>온열 회복</color> 보유 중일 경우 대상에게 무작위 강력한 버프 <color=#f26c1c>1개</color>를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "8f68fff4dbeb9962f2616996099778c977a4713879e4a09951a18416afa4d584"
+      },
+      "202906": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>식전 준비</color>의 범위가 <color=#f26c1c>자신 주위 반경 5칸</color>으로 변한다. <color=#3487e0>이동 감소Ⅱ</color> 효과를 부여하지 않고, 대신 최대 <color=#f26c1c>2개</color> 대상에게 <color=#3487e0>도발</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다. 쿨타임이 <color=#f26c1c>3턴</color>으로 변한다.",
+        "description_sha256": "e9e1cca424def6328119c1b086d058c51dd3f0e7b790c58b8b1367a4aa03cd4b"
+      },
+      "203201": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>조율</color> 보유 시 이동력 <color=#f26c1c>+1칸</color>.",
+        "description_sha256": "991a174c6611b11c9f68ed57fb707dcae08fc1c81a1ff2730265cb255d5aec56"
+      },
+      "203204": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신의 이동력이 대상보다 높을 경우 액티브 공격 전에 <color=#3487e0>조율</color> 효과를 <color=#f26c1c>1스택</color> 얻는다.",
+        "description_sha256": "9160d9efb2db06ae2b9f6dfd53710fa411e4dc72c4e590a0369e596e767d0919"
+      },
+      "203205": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>절조금성</color> 사용 시, 보유한 <color=#3487e0>조율</color> <color=#f26c1c>3스택</color>마다 추가로 버프를 <color=#f26c1c>1개</color> 정화한다.",
+        "description_sha256": "f7dc10420dcf699276a374e4a61129e75803225c7b334494f5c423b5ed3a51c6"
+      },
+      "203301": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "대상이 <color=#3487e0>마비</color> 보유 시, 대상에게 주는 안정 피해 <color=#f26c1c>+2점</color>.",
+        "description_sha256": "77179876e418026d4a442ccfc4a858bdc8696652777e4335f78db0d9d6140906"
+      },
+      "203302": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>필승의 가늠자</color>가 <color=#d4ae08>전도 피해</color>를 줄 경우, <color=#3487e0>마비</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다. <color=#3487e0>통전</color> 효과는 부여하지 않는다.",
+        "description_sha256": "ec5a86553f9c53c28f0d4b5b1f799d618a152d9a5a6225d81b85cdbe8f923add"
+      },
+      "203303": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "대상이 <color=#3487e0>마비</color> 보유 시, 공격하기 전 대상에게 디버프 <color=#f26c1c>2개</color>를 부여한다.",
+        "description_sha256": "7a27449a83af28e1cb913f2c877fd32ab9fdd9ce8d8fd7ade7ebff9d02d1f031"
+      },
+      "203304": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>긍정적 마인드</color> 사용 시, 자신이 <color=#3487e0>전격</color> 효과를 가지고 있을 경우 엄폐 효과를 <color=#f26c1c>15%</color> 무시한다.",
+        "description_sha256": "13eb33b3ef0f2da33ea7d229e5b3d79361e9bd4f0c28df319934750dd0b69003"
+      },
+      "203305": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>통찰</color> 보유 시 받는 안정 피해 <color=#f26c1c>-1점</color>",
+        "description_sha256": "61a9d5642fafa142a9e20fab8fd2eeb3ed156338e7c0f162c2f240ed8bc4352c"
+      },
+      "203306": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "대상을 <color=#3487e0>마비</color> 상태로 만들 경우, 액티브 공격 후 <color=#3487e0>추가 이동</color> <color=#f26c1c>3칸</color>을 얻는다.",
+        "description_sha256": "1dc8ca5735becae1190eae1123cad2f3162b17805a7a669f67012baf77a5e7fe"
+      },
+      "203501": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 <color=#3487e0>기세</color> <color=#f26c1c>4스택</color>을 얻는다.",
+        "description_sha256": "f6627bd7d5efee0b881015547d4456db3130a715240bbdd396662ff12444c00a"
+      },
+      "203502": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신 <color=#f26c1c>주위 반경 8칸 안</color>의 적 유닛이 액티브 공격하기 전, 공격자에게 <color=#3487e0>매복</color>을 1회 가하여 공격력 <color=#f26c1c>60%</color> <color=#d4ae08>전도 피해</color>와 <color=#f26c1c>2점</color>의 안정 피해를 준다. 스킬 사용 전 대상에게 <color=#3487e0>통전</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다. 매 턴 최대 <color=#f26c1c>2회</color> 발동.",
+        "description_sha256": "07ce8b44912660e3fd30a2571971b0fb6b7d3898e0960e1ea3c3dd2462ef9015"
+      },
+      "203503": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>도발</color>, <color=#3487e0>도피</color>, <color=#3487e0>유도</color> 또는 <color=#3487e0>기절</color> 효과를 부여받으면 이를 즉시 정화한다. 쿨타임 <color=#f26c1c>1턴</color>.",
+        "description_sha256": "63b67c0cf218c9b4ba225f67e231591203d6694264f9fe49ce99c8695de224cc"
+      },
+      "203504": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시 공격력이 가장 높은 아군 인형에게 <color=#3487e0>양전하</color> 효과를 <color=#f26c1c>3턴간</color> 부여한다.",
+        "description_sha256": "8626571e52b68ee51cf72eb561d4f6e9abede5d92f72faa04849470ec274ea9d"
+      },
+      "203505": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신 외의 아군 <color=#3487e0>양전하</color> 보유자가 공격하기 전, 공격 대상에게 <color=#3487e0>방어 감소Ⅱ</color> 효과를 <color=#f26c1c>2턴간</color> 부여한다.",
+        "description_sha256": "a14bb4d918c168df3c1a2e9f1bfd6b62736e554a826b854923f942c040167178"
+      },
+      "203602": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>유리한 순환</color> 사용 시, 처치한 적 <color=#f26c1c>하나</color>마다 <color=#3487e0>행동 지원</color> 횟수 <color=#f26c1c>+1회</color>.",
+        "description_sha256": "02cb44cdc738888eb391e2aebc89ca56bfc8849af79af234958fbee75174fd1b"
+      },
+      "203606": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 종료 시 <color=#3487e0>온열 회복</color> 효과를 가진 경우 리몰딩 지수를 <color=#f26c1c>1점</color> 얻는다.",
+        "description_sha256": "23e6eb4ef5cae0af46dca02fb261f0a2638d93c10c85a45703ef345498fd8f62"
+      },
+      "203805": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>절호의 순간</color> 사용 시 대상에게 <color=#3487e0>공격 감소Ⅰ</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "4251b011ef4961fc8714f7c170d1f6f970e50c6be6547b86e85a81bd05517cec"
+      },
+      "203905": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>기절</color>, <color=#3487e0>도발</color>, <color=#3487e0>마비</color> 효과를 부여받으면, 즉시 해당 효과를 정화하고 1턴 동안 <color=#3487e0>기절</color>, <color=#3487e0>도발</color>, <color=#3487e0>마비</color> 효과에 면역이 되면서, 동시에 <color=#3487e0>서리 보호막</color> 효과를 <color=#f26c1c>3턴 간</color> 얻는다. 서리 보호막 수치는 기초 공격력의 <color=#f26c1c>60%</color>이며, 대상의 최대 체력 <color=#f26c1c>100%</color>를 넘을 수 없다. 전투마다 최대 <color=#f26c1c>1회</color> 적용.",
+        "description_sha256": "65c7424258abbd2b0e562cae70efa75a8ec48f7a7eabbca7c6689f5dd34f163c"
+      },
+      "204002": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "「시티 가디언」이 <color=#3487e0>정비</color> 상태일 때 파파샤가 주는 피해 <color=#f26c1c>+20%</color>.",
+        "description_sha256": "52a975e286e34a759ae3dc889731cbaac57f9434e33fe67788b1445bb6428c59"
+      },
+      "204006": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, 자신과 「시티 가디언」 중 공격력이 낮은 쪽은 <color=#3487e0>훈장의 휘광</color> 효과를 <color=#f26c1c>1턴 간</color> 얻는다.",
+        "description_sha256": "4222a15ec54039ddd2dc667fb2a7bff66bb67b8bbaaf218ed9911f8f00f6c4a9"
+      },
+      "204103": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#42cce0>빙결 피해</color>를 줄 경우 대상에게 <color=#3487e0>응고</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "5fa40f302c6ee7b4a228cbd0d6043e7d12d066f79abe0abb3ab2f593d0cd3652"
+      },
+      "204106": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>마인드 튜닝</color>에 효과가 추가되어 <color=#3487e0>일회용 보호막</color> 효과를 <color=#f26c1c>1스택</color> 얻는다.",
+        "description_sha256": "698ba1909834da382fe5b9d08d1f0fcabbe52069e1776a02bf68b57df6c9dfc6"
+      },
+      "204202": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신이 <color=#d4ae08>전도 피해</color>를 줄 때, 대상이 안정 붕괴 중이고, <color=#3487e0>전력 충전</color> 보유 중일 경우, 추가로 고정 피해를 준다.",
+        "description_sha256": "db41f4a485776a13fa4b2f6fabe7615df0de617543b0d357c5454e711080b6a1"
+      },
+      "204203": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "안도리스가 아군에게 <color=#3487e0>양전하</color> 효과를 부여할 때 해당 아군과 모든 자동 포탑의 디버프를 <color=#f26c1c>2개</color> 정화한다.",
+        "description_sha256": "27a8a2c2f784540146159009055d4dff79eb3c37990681356043059a1ba2b5e7"
+      },
+      "204204": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "안도리스가 존재하는 한, <color=#3487e0>양전하</color>를 보유 중인 아군 유닛이 행동 종료 시 자신 <color=#f26c1c>주위 반경 3칸 안</color>에 <color=#3487e0>양전하</color>를 보유 중인 다른 아군 유닛이 있을 경우 <color=#3487e0>엄호</color> 효과를 <color=#f26c1c>1스택</color> 얻는다.",
+        "description_sha256": "fef534d0b097d018c447746f877466234f25f892ad3689a100db529488e343ec"
+      },
+      "204205": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시, 모든 아군 인형에게 <color=#3487e0>양전하</color> 효과를 부여한다.",
+        "description_sha256": "748191016e77cbb150009d4a0b50d6e5fc904d484c2c625a1daa0c078ef1b88e"
+      },
+      "204206": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시, 최대 체력이 가장 높은 적 유닛에게 <color=#3487e0>전력 충전</color> 효과를 부여한다.",
+        "description_sha256": "4e7f6999927c9e8b8f542ade83da479947d78e1459a9be7c03c99e32ef2db8c2"
+      },
+      "204301": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "필드에 <color=#3487e0>열상</color> 효과를 보유 중인 적 하나마다 자신의 이동력 <color=#f26c1c>+1칸</color>, 최대 <color=#f26c1c>+3칸</color>.",
+        "description_sha256": "02ab66a9dea06ace4e083c8c6b4a9a1146976fc4d0b25b64ccb57982f2dca9df"
+      },
+      "204305": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 종료 시, 자신 <color=#f26c1c>주위 반경 2칸 안</color>에 <color=#3487e0>열상</color> 효과를 가진 적이 있을 경우, <color=#3487e0>범위 방어Ⅰ</color> 효과를 <color=#f26c1c>1턴</color>간 얻는다.",
+        "description_sha256": "a50d2b82f04035c9f1eb63cf3192a909ee42eaaa004252f1a4015aac298bb909"
+      },
+      "204306": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>상처</color> 효과를 가진 적이 쓰러질 때 자신의 공격력 <color=#f26c1c>+4%</color>, 최대 <color=#f26c1c>+20%</color>.",
+        "description_sha256": "ab5245a05b3d45f939ac0fc5ac5add3efe814acc68e185ec0bf0082f22cd793a"
+      },
+      "204401": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>멜트다운 로스트</color>로 주 타깃을 처치한 경우 그 <color=#f26c1c>주위 반경 3칸 안</color>에 <color=#3487e0>소각</color> 타일을 <color=#f26c1c>2턴</color> 간 생성한다.",
+        "description_sha256": "b0c1f13bcfa1a169170640a038f492992324c92a29785eeaf803177e341b66fc"
+      },
+      "204406": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "사거리 안의 적 유닛이 불덩이를 부여받을 때 <color=#3487e0>긴급 지원</color>을 가하여 공격력 <color=#f26c1c>60%</color> 연소 피해와 <color=#f26c1c>1점</color>의 안정 피해를 준다. 턴당 최대 <color=#f26c1c>1회</color> 발동.",
+        "description_sha256": "efd3ef40c2ab44680a39caae9a6209e01dd1a55323aa5788f056c24994d99274"
+      },
+      "204501": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>잠복</color>의 효과 종료 시 자신은 최대체력 <color=#f26c1c>30%</color>만큼의 체력과 <color=#f26c1c>4점</color>의 안정 지수를 회복한다.",
+        "description_sha256": "a74005c4ca4f8a2b9e680e5180c0b6ca3750e9842ec3842cea1a83911df326e4"
+      },
+      "204502": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신이 <color=#3487e0>지속 방전</color> 보유 중일 경우 이동 디버프 효과를 받지 않는다.",
+        "description_sha256": "19e958a2abc515e1fc00de2d14f489658624b950f30fd7754a3d4365a6c5bdc7"
+      },
+      "204503": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, 자신 <color=#f26c1c>주위 반경 5칸 안</color>에 적 유닛이 존재할 경우 <color=#3487e0>이동 상승Ⅰ</color> 효과를 <color=#f26c1c>2턴</color>간 얻는다.",
+        "description_sha256": "1d80462c5e8cf738ce599898e4fc9da32682196b30d1fbb1ffb0b280262117c1"
+      },
+      "204504": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>폭렬 도토리</color>로 <color=#3487e0>음전하</color> 보유자를 공격할 경우 공격력 <color=#f26c1c>+10%</color>.",
+        "description_sha256": "4829d8620fa960f10efb8bb901411c7de8f9d8ddade4375770648f78c547eef9"
+      },
+      "204505": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 종료 시 필드에 <color=#3487e0>음전하</color> 보유 중인 보스 유닛이 존재할 경우 <color=#3487e0>치명률 상승</color>, <color=#3487e0>피해 상승</color> 효과를 <color=#f26c1c>1턴</color>간 얻는다.",
+        "description_sha256": "bde4b3b88b8a71be1c478e85ba114a4423d9715b8e36b53b66816fa392c726cc"
+      },
+      "204802": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, 체력이 가장 높은 적에게 <color=#3487e0>그을음</color> 효과를 <color=#f26c1c>3턴 간</color> 부여한다. 쿨타임 <color=#f26c1c>2턴</color>.",
+        "description_sha256": "5fd566c0f0bf152563eebe3e318cccfb301222b2cc122f9abc6003f3e4d8b8d2"
+      },
+      "204804": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 공격 전, 적 대상에게 <color=#3487e0>불덩이</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "894913b1cb7ad5295e68c209760699e02ef3a33b885dc0df9c3ccac45f31b7e2"
+      },
+      "204805": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "이동 후 <color=#3487e0>일회용 보호막</color> 효과를 1스택 얻는다.",
+        "description_sha256": "ca475cc3d20f9b6a9665cd09c75f188726526f3e53f8cdebfb1e2947a7893596"
+      },
+      "204901": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>광역 증폭</color>을 사용 후 <color=#f26c1c>6칸</color> <color=#3487e0>추가 이동</color>을 얻는다.",
+        "description_sha256": "133321f9f781ef6da3065b3abc13f3813b97618f519fdd3b74bf2a14bb7434c5"
+      },
+      "204902": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>킬러 프로그램</color> 효과를 부여할 때, 추가로 <color=#3487e0>퇴행</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다.",
+        "description_sha256": "b3a63325f612737bdd12056e79f2704fc5c158a7cfc0d09d2904a1b64700e742"
+      },
+      "204903": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신이 행동 종료 후, <color=#3487e0>우선 프로세스</color> 효과를 가진 아군 유닛은 <color=#3487e0>이동 상승Ⅱ</color>효과를 <color=#f26c1c>1턴간</color> 얻는다.",
+        "description_sha256": "d22c5c94cf5ba7ebdf649faf9760072511aabf7e4829551da51fbbe2b7177262"
+      },
+      "204904": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>우선 프로세스</color> 효과를 가진 아군 유닛 <color=#f26c1c>하나</color>마다, <color=#3487e0>킬러 프로그램</color>의 효과 발동 시 스택당 피해 계수 <color=#f26c1c>+2%</color>.",
+        "description_sha256": "0423f07b6dfb38deb9486de33b60d0fad0b62439e9290b549bc71ff71d30db32"
+      },
+      "204905": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>우선 프로세스</color> 효과를 가진 아군 인형에게 액티브 스킬 <color=#3487e0>광역 증폭</color>을 사용한 후, <color=#f26c1c>1개 전체턴</color> 동안 자신의 치명률 <color=#f26c1c>+20%</color>.",
+        "description_sha256": "c39ea24d9fb89030fec71bb7a84bb0052c5f1d921dd45e288ce056ecb1fe023a"
+      },
+      "205002": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>무영 사슬</color>로 대상을 하나만 명중한 경우, 추가로 <color=#f26c1c>1회</color> 공격력 <color=#f26c1c>10%</color> 고정피해를 주고 <color=#3487e0>습기</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "8753f948a95e3efa54fa0424a8bb96d32d93542f191f7b82a55d8c9621acd0d4"
+      },
+      "205004": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>정풍파</color> 사용 시 <color=#3487e0>일회용 보호막</color> 효과를 <color=#f26c1c>1스택</color> 얻고, 대상을 <color=#f26c1c>2칸</color> 밀어낸다.",
+        "description_sha256": "9d6db2e644dbcbaeed7ef787473fd30fa5ca26c23f6d6e6d7efdf1321387e5b6"
+      },
+      "205006": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>행동 지원</color> 전에 대상의 버프를 <color=#f26c1c>2개</color> 정화한다.",
+        "description_sha256": "b4f7aecd0f919fcad996e1ec26c06626b858c444566d121c8a1d7fac6369ffb6"
+      },
+      "205102": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "약점 공격 시, 공격 이후 대상에게 <color=#3487e0>독소 고리</color> 효과를 부여한다.",
+        "description_sha256": "85d50addac92c93f7ba95732e7ebb2d008816be1fbf794100a4de97b5cff0b52"
+      },
+      "205103": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>드림 버스트</color> 사용 시, 공격 전 대형 목표에게 <color=#3487e0>강산 부식Ⅱ</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "890b5a541323ffbabe44212bd96f9eca339482ebbe00092ebca5abe8382f035f"
+      },
+      "205104": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>꿈 없이 좋은 밤</color> 사용 시, 가장 가까운 적 유닛의 <color=#f26c1c>주위 반경 2칸 범위</color>에 <color=#3487e0>독장</color> 타일을 <color=#f26c1c>2턴 간</color> 생성한다.",
+        "description_sha256": "a9daf7c0c65edb9d771e9b495306f8e32d6a8232cd308d4240c34be109d84a34"
+      },
+      "205201": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, 적이 하나뿐일 경우 <color=#3487e0>강산 주입</color> 효과 <color=#f26c1c>1스택</color>을 <color=#f26c1c>2턴 간</color> 부여한다. 그리고 리몰딩 지수를 <color=#f26c1c>2점</color> 얻는다.",
+        "description_sha256": "76e5bc9e6444ec5f71c9bf93d33378c95d4e8401ba5101e8056d192e18f75b12"
+      },
+      "205203": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>강산 주입</color>의 효과가 추가된다. 안정 붕괴한 대상에게 주는 피해 <color=#f26c1c>+15%</color>.",
+        "description_sha256": "23997876221d9dda552cce2287ea4f346f8382067b91956c64e0b24743d1c9ca"
+      },
+      "205206": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "보유자가 <color=#3487e0>독성 침투</color>의 피해를 받고 쓰러지지 않을 경우, <color=#3487e0>강산 주입</color> 효과 <color=#f26c1c>1스택</color>을 <color=#f26c1c>2턴 간</color> 얻는다.",
+        "description_sha256": "fc0f73ffc1adc743086e2a93ded09eb6c19bde6284a725624689cd2a4155e1a1"
+      },
+      "205302": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "보유한 <color=#3487e0>공격적 투자</color> <color=#f26c1c>1스택</color>마다 방어력 <color=#f26c1c>+5%</color>.",
+        "description_sha256": "f506f6a5d8ee05a760dd347607f3c7c8b7aee3f8499985ee658a07272a6d7412"
+      },
+      "205303": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시 자신의 <color=#3487e0>공격적 투자</color> 스택 수가 <color=#f26c1c>3스택</color> 이상일 경우, <color=#3487e0>엄호</color> 효과 <color=#f26c1c>2스택</color>을 얻는다.",
+        "description_sha256": "214f4412c6e896226797d0428fab1a56f1924d101726083498a517daf1435d82"
+      },
+      "205305": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>기절</color>, <color=#3487e0>도발</color>, <color=#3487e0>마비</color> 효과를 부여받을 때 즉시 이를 정화하고 <color=#f26c1c>1턴</color> 동안 <color=#3487e0>기절</color>, <color=#3487e0>도발</color>, <color=#3487e0>마비</color> 효과에 면역이 된다.\n동시에 자신은 최대 체력의 <color=#f26c1c>20%</color>만큼 체력을 회복한다. 쿨타임 <color=#f26c1c>3턴</color>.",
+        "description_sha256": "c67e08c6060877ff37bfa6cdf3dca13708f87356229451ee2507e6b760e8c04b"
+      },
+      "205402": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>베스트 댄서</color> 발동 후 자신의 체력을 최대 체력 <color=#f26c1c>20%</color>만큼 회복한다.",
+        "description_sha256": "6ba4b4ea4e0a33a59150bb2225b6942489a12cc838bc18a23c969eaace399a10"
+      },
+      "205404": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>안무의 진수</color>로 적에게 <color=#3487e0>기절</color> 부여 후, <color=#3487e0>기절</color> 해제 시 <color=#3487e0>이동 무력화</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "76fafee0967e6293d337b11ca1b32a0c503862758fc5194cce3a8c9ff676184c"
+      },
+      "205406": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>절대 안 져</color> 효과 적용 중 자신의 공격력 <color=#f26c1c>+10%</color>.",
+        "description_sha256": "5d40c886f1a460952e6b253ac39d7ae9b913cd1c6e16caa207bdf284f7d25644"
+      },
+      "205502": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "대상이 <color=#3487e0>죄악감</color> 보유 중일 경우, 추가로 안정 피해를 <color=#f26c1c>2점</color> 준다.",
+        "description_sha256": "2fd0f157825ec7f8e12302785fa4ee00381f57dd600aa9caa0f638ceac7afa1d"
+      },
+      "205504": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>파트너 호출</color>을 사용 후, 효과 범위에 <color=#3487e0>암류</color> 타일을 <color=#f26c1c>2턴 간</color> 생성한다.",
+        "description_sha256": "e2b025f76670a41a22c6b88214a3b5e48577d759c42b81b2afef51baf7939c6f"
+      },
+      "205505": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "공격 후 대상이 안정 붕괴 상태일 경우 <color=#3487e0>도피</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다.",
+        "description_sha256": "4c3a1eb8010e5b98f61f52d2533f43391c448a9b27d2f9845c59f177a1487778"
+      },
+      "205506": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>단서</color> 획득 시, 자신은 <color=#3487e0>공격 상승Ⅱ</color> 효과를 <color=#f26c1c>1턴 간</color> 얻는다.",
+        "description_sha256": "4256f89a917c1599222ff8489696edc147fcd2beb10b6cdd0c4f8a5d8a79eefc"
+      },
+      "205601": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 <color=#3487e0>초전도 코드</color> 2스택과 리몰딩 지수 <color=#f26c1c>1점</color>을 얻는다.",
+        "description_sha256": "39f3dd5069ca8c4028b088fe47b5a411d79f31e9378f3c39baa8effc67bfb993"
+      },
+      "205603": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>긴급 지원</color>하기 전, 대상의 버프를 <color=#f26c1c>1개</color> 정화한다.",
+        "description_sha256": "7b8d57d3fd7b8f8541612193d721bb26163966deec6890792db4611a76368a55"
+      },
+      "205604": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>초전도 섬격</color> 사용 후 <color=#3487e0>은폐</color> 효과를 <color=#f26c1c>1턴간</color> 얻는다.",
+        "description_sha256": "e07a2e6e7a3b96ae08c6ca7093ccfa2ff03e6e8ab91e1fce894c5490eb63d33c"
+      },
+      "205605": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "아군 유닛이 액티브 공격하기 전 대상에게 <color=#3487e0>음전하</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다.",
+        "description_sha256": "4078d46c2120580da463d6e21296bd2859bef69d1633a82bc2085352a102007d"
+      },
+      "205606": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 <color=#3487e0>고주파 타격</color> 효과를 <color=#f26c1c>3턴간</color> 얻는다.",
+        "description_sha256": "53b08034252a71623bc01c3fa3b2e443eb3a61441cc13901ae0a13c459c6f3ea"
+      },
+      "205701": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>이어진 마음</color> 보유자인 아군 유닛이 액티브 공격 또는 매복을 하기 전에, 공격 대상에게 <color=#3487e0>방어 감소Ⅱ</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "fc5231f232bf00a67e7edfb454a9e46fe355010a7830209093befdce9f2815b9"
+      },
+      "205702": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 종료 시, 자신이 <color=#3487e0>찬란한 승화</color> 보유 중일 경우 <color=#3487e0>공격 상승Ⅱ</color> 효과를 <color=#f26c1c>1턴 간</color> 획득한다.",
+        "description_sha256": "15d2f1b17e259366c6ad0098b4d9746c827692e18c257d7ba5d756f1ff9ea45e"
+      },
+      "205703": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "일반공격 <color=#3487e0>울트라 샷</color> 사용 후, 자신은 <color=#3487e0>약점 판명</color> <color=#f26c1c>2스택</color>을 얻는다.",
+        "description_sha256": "605e56df1851ab11caa519e781c8346e88565572e9910d9ba1e8d7f47cc9a3d2"
+      },
+      "205704": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신 또는 <color=#3487e0>이어진 마음</color> 보유자인 아군 유닛이 <color=#3487e0>보호막</color>계 효과 보유자인 적에게 <color=#42cce0>빙결 피해</color>를 줄 때, <color=#3487e0>보호막 관통율</color> <color=#f26c1c>+30%</color>, 주는 피해 <color=#f26c1c>+20%</color>.",
+        "description_sha256": "02de6ea0775af62b841d2d3697aec2513446f74c64da7888447d2583b10f5056"
+      },
+      "205705": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "아군의 <color=#3487e0>서리밭</color> 타일 위에서 일반공격 <color=#3487e0>울트라 샷</color> 또는 결전기 <color=#3487e0>사이클론 로어</color>를 사용한 후, 추가 이동 <color=#f26c1c>5칸</color>을 얻는다.",
+        "description_sha256": "3524031cd18e475dede744383dde4812ac0ab81ef55739bbe300ec8fdca3cd9c"
+      },
+      "205706": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>찬바람 침습</color> 발동 전 대상의 버프를 <color=#f26c1c>2개</color> 정화한다.",
+        "description_sha256": "b29aa124dbb4d4ebdadd3097ef7071ca6fa2aaebb902d79ce2ea05ac40bf85e1"
+      },
+      "205802": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "레이니가 액티브 스킬 <color=#3487e0>연산력 압박</color>을 사용하거나 페르소나가 액티브 스킬 <color=#3487e0>연산력 오버클럭</color>을 사용한 후, 다른 쪽이 스킬 사용 시, 대상을 <color=#f26c1c>2칸</color> 밀어낸다.",
+        "description_sha256": "1f03f6e68ae3ebf33c74607ccdb949d55c877518d1c3edbbd878bd782443a3b5"
+      },
+      "205803": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "아군 턴 종료 시, 레이니와 페르소나 사이의 거리가 <color=#f26c1c>3칸 이상</color>일 경우, 양쪽은 <color=#3487e0>범위 방어Ⅱ</color> 효과를 <color=#f26c1c>1턴</color>간 얻는다.",
+        "description_sha256": "47663e28f000b4d92b4adebda1919ab49f28755bff3d85ef3a7866b3bdd544c0"
+      },
+      "205804": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>페르소나</color>가 사라질 때, 결전기 【모조 파트너】의 쿨타임을 초기화한다. 전투 중 최대 <color=#f26c1c>1회</color> 발동.",
+        "description_sha256": "95a81a9e38fcc05d3065c3c941784a41a4b8fafa0aa31d7d0937556d317c5d36"
+      },
+      "205901": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시 <color=#3487e0>일회용 보호막</color> 효과를 얻는다.",
+        "description_sha256": "5db2f509209db4cbaa292974c96d6daa99f129d9915bd3557797418e832de5c0"
+      },
+      "205903": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "필드 전체에서 아군 인형을 <color=#f26c1c>하나</color> 선택해, 이번 전투에서 그 인형은 이동과 액티브 공격을 할 수 없게 된다. 대신 그 아군이 살아있는 한 모든 적의 방어력 <color=#f26c1c>-15%</color>. 자신은 <color=#3487e0>추가 이동</color>을 얻고 지시를 1회 사용할 수 있다.",
+        "description_sha256": "4970df4d3c36bd259ca34faff658fd2b8193a71cae526e748f110039df4404bc"
+      },
+      "205905": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신이 <color=#3487e0>당 충전</color> 보유 중일 경우, 공격하기 전 자신의 디버프를 <color=#f26c1c>1개</color> 정화한다.",
+        "description_sha256": "294ac75c914face474760569ea96e94ac979867df5bea48b9b13927042e12c3b"
+      },
+      "205906": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "결전기 <color=#3487e0>당분 과섭취</color>를 사용하기 전 <color=#3487e0>치명률 상승Ⅱ</color> 효과를 <color=#f26c1c>2턴간</color> 얻는다.",
+        "description_sha256": "5122fdd9bd199604184c9110077a96f2ab58738d20718f0f1fa58a48d335f9ab"
+      },
+      "206001": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>칼날 공명</color>의 스택이 처음으로 최대치에 도달한 후, 자신의 치명률 상승.",
+        "description_sha256": "74e8852cc10f90d29619e607e8369ccec055ee6450f8130fac361f490ce42716"
+      },
+      "206002": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, 필드의 모든 적에게 <color=#3487e0>절상</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다.\n<color=#f26c1c>2턴</color>마다 최대 <color=#f26c1c>1회</color> 발동.",
+        "description_sha256": "c323a88ddcf4789a5df6904bdca5fd80e0b683d1273fa13246fcff663a7b057f"
+      },
+      "206004": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>칼날 공명</color> <color=#f26c1c>1스택</color> 소모 시마다, 자신의 체력과 안정 지수를 회복한다.",
+        "description_sha256": "e828b835b77bfb0f939fd1e926edb9d63daa9de98f926c219c4b021ef67e9f9c"
+      },
+      "206005": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>행동 지원</color>하기 전, 대상의 버프를 정화한다.",
+        "description_sha256": "bf3d1559219de0408d607cf74837633b0ddf0d014140cd5e4f11d2a1f0546286"
+      },
+      "206101": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 공격하기 전 대상에게 <color=#3487e0>응력 균열</color> 효과를 <color=#f26c1c>2턴간</color> 부여한다 .",
+        "description_sha256": "dd13c806673ca0a0cc83715a4f5e32febcfcfcb611f4f325f5671a1021d23b1d"
+      },
+      "206103": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 종료 시, 엄폐물에 인접하지 않은 아군 유닛에게 <color=#3487e0>피해 차감Ⅱ</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다 .",
+        "description_sha256": "cd114fda10bb607bf8d05820a9433901821ce2faf6ab4e9c20e7c6aa7cdd3b01"
+      },
+      "206201": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>일제사</color> 발동 전 대상에게 <color=#3487e0>불덩이</color> 효과를 <color=#f26c1c>2턴간</color> 부여한다.",
+        "description_sha256": "949e737ad034eda6bb1b284e0c0dfbbb6a02729fa2b699d1df55eb4cab1005d7"
+      },
+      "206204": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>불덩이</color> 보유자를 공격할 때, 주는 피해 <color=#f26c1c>+15%</color>, 그리고 <color=#3487e0>방어 감소Ⅱ</color> 효과를 <color=#f26c1c>2턴간</color> 부여한다.",
+        "description_sha256": "a654b485d85d82bd6c7f743e46fa7f033a7ed7092cdb5a469f7578b8884ccccd"
+      },
+      "206206": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>양철 호위대</color> 보유자가 행동 종료 시 <color=#3487e0>공훈</color> <color=#f26c1c>2스택</color>을 얻는다.",
+        "description_sha256": "f8149f435a466060b820e5bd992f46a9dd1588656bb887892d1f0d34ca5ce87c"
+      },
+      "206303": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>탐정의 플롯 아머</color>의 최종 피해 흡수 비율이 <color=#f26c1c>90%</color>로 증가.",
+        "description_sha256": "2ccff0f6ac078aa25086930f75c8702a6e1a5713732fcc8621d112a556a9402d"
+      },
+      "206305": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>기절</color>, <color=#3487e0>도피</color> 효과 면역. 치료 효과 <color=#f26c1c>+30%</color>.",
+        "description_sha256": "4605016091e9b093272a2f993720fe4a7f0c2bb0a929a416bed71078a591b2fe"
+      },
+      "206306": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>탐정의 플롯 아머</color>의 행동 종료 시 자신에게 주는 고정 피해 효과가 <color=#f26c1c>2회</color>로 변하고, 받는 고정 피해 <color=#f26c1c>-15%</color>.",
+        "description_sha256": "836e95aa84deba3e56455df2d6b761f78f382b398c8c615d5ba0f3ccef4490c5"
+      },
+      "206402": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 사용 후, 자신의 <color=#3487e0>아리오스</color>의 체력을 공격력 <color=#f26c1c>80%</color>만큼 치료한다.",
+        "description_sha256": "de552ee356352cf450db30ac75b2b794dbc8ebeb2cfacbebbff8429cde54c9d6"
+      },
+      "206403": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신과 <color=#3487e0>아리오스</color>가 공격한 후, 적에게 <color=#3487e0>방어 감소Ⅱ</color> 효과를 <color=#f26c1c>2턴</color>간 부여한다.",
+        "description_sha256": "425e614e448111a439bb373ea0916bdf96e6d182655b1d8d1f227af5c737031d"
+      },
+      "206404": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>아리오스</color>가 반격한 후, <color=#3487e0>공격 상승Ⅱ</color> 효과를 <color=#f26c1c>1턴</color>간 얻는다.",
+        "description_sha256": "a5197f3e8bf26dea3669904ad93a2b8a93b8a659b6a6e049036347f4f76b304d"
+      },
+      "206501": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>액화질소 가시</color> <color=#f26c1c>주위 반경 4칸 안</color>의 적 유닛이 <color=#3487e0>한기</color> 효과를 부여받을 때, 범위 안에 <color=#3487e0>서리밭</color> 타일을 <color=#f26c1c>3턴간</color> 생성한다.",
+        "description_sha256": "db0971fa87cda924c3919f46272c5c72bc10398663118ad5dc20e6d92102c0cc"
+      },
+      "206502": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 리몰딩 지수를 <color=#f26c1c>3점</color> 얻고, <color=#3487e0>전투 준비</color> <color=#f26c1c>3스택</color>을 얻는다.",
+        "description_sha256": "482899f14ee4a28dd389f6e51dbaa8507dfdecc75d4aedd37c107bc22b383d82"
+      },
+      "206503": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "아군 <color=#3487e0>혹한 보호막</color> 보유자가 받는 안정 피해 <color=#f26c1c>-1점</color>.",
+        "description_sha256": "be8eb2fa312f72abd16f48fb92371ea6a1d0e61a1badc8b15e14bb7bd22359a9"
+      },
+      "206504": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>전투 준비</color> <color=#f26c1c>1스택</color> 소모할 때마다, 자신의 공격력 <color=#f26c1c>+3%</color>, 최대 <color=#f26c1c>+18%</color>.",
+        "description_sha256": "3b17e79f2945426bf57ef5f9c8749d841b9ada84e98ad430ccc1ae5b2a74bf99"
+      },
+      "206601": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>천공의 늑대 무리</color>의 공격 또는 패시브 효과가 보스 유닛을 맞히거나 적을 <color=#f26c1c>3기 이상</color> 맞힌 경우 <color=#3487e0>일회용 보호막</color> 효과를 얻는다.",
+        "description_sha256": "16d76d706bbf2e18a3dc407902450ef54ed4a257a3eeba8c35b4887b8ee2d761"
+      },
+      "206602": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "결전기 <color=#3487e0>크래시 팽</color>의 패시브 효과를 발동한 후, <color=#3487e0>이동 상승Ⅱ</color> 효과를 <color=#f26c1c>2턴간</color> 얻는다.",
+        "description_sha256": "9e288ea1f314808545f362f0624f6c4bba1ecaf7f97b2bcb96b97364bb9d7710"
+      },
+      "206603": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "모든 <color=#3487e0>행동 지원</color>의 범위가 필드 전체로 변하고, 보스 이외 유닛에게 주는 피해 <color=#f26c1c>+30%</color>.",
+        "description_sha256": "3c592c2799f54f6c8a2d66424aec47d324065e6a8c02b670900c96628e58e057"
+      },
+      "206605": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "공격하기 전 <color=#3487e0>과관통 보너스</color> 효과를 <color=#f26c1c>3턴간</color> 얻는다.",
+        "description_sha256": "071db53b331ea72cebcc06dca4f25d99def983930aa2996b2a8b2a4a9182f176"
+      },
+      "206701": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, 자신은 <color=#3487e0>차징 엣지</color> <color=#f26c1c>3스택</color>을 얻는다.",
+        "description_sha256": "818e2a48ea24a87761ea108c6da64fcfaeb3910803971eab25e06e84c31a0b8e"
+      },
+      "206704": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 종료 시, 자신과 <color=#3487e0>감싸기</color> 보유자에게 <color=#3487e0>엄호</color> <color=#f26c1c>2스택</color>을 부여한다.",
+        "description_sha256": "5129737dc1bf6b2331e7e7c282012f92bfd956b63f7d66808a0caec0cd418a78"
+      },
+      "206705": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, 자신이 체력이 <color=#f26c1c>30% 이상</color>일 경우, <color=#3487e0>찬란한 모성</color> 효과를 얻는다.",
+        "description_sha256": "825ca6a9c0f9ac889c84f38a6bf86f0ea629d53d3fc20dd335106d4780f9515c"
+      },
+      "206706": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "받는 안정 피해 <color=#f26c1c>-2점</color>. \n<color=#3487e0>기절</color>, <color=#3487e0>도피</color> 효과를 받지 않는다.",
+        "description_sha256": "0b0aab176915b1568f2012fc780d80b771f6952843877b520da8e1d728e41d19"
+      },
+      "206801": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시, 필드의 적 유닛 중 무작위 <color=#f26c1c>3기</color>에게 <color=#3487e0>벚꽃 스탬프</color> <color=#f26c1c>1스택</color>을 부여한다.",
+        "description_sha256": "318811fea55e517ec1fe051e7ac5d93560c8f35839f998120f76852ed3e86a5b"
+      },
+      "206802": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "결전기 이외의 스킬로 <color=#3487e0>벚꽃 스탬프</color> 부여 시, 추가로 <color=#3487e0>불덩이</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다.",
+        "description_sha256": "1b4d784d3ffc03890902b8d594002d419decdffe67ac65ed8bbd2189b63274da"
+      },
+      "206803": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>불운</color> 부여 시, 대상의 버프를 <color=#f26c1c>1개</color> 정화한다.",
+        "description_sha256": "2e9e97e77b51d86b29b8eeea3af0c84587b04986a557d6813622b89e2707c5d8"
+      },
+      "206804": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 필드에서 체력이 가장 높은 적에게 <color=#3487e0>불운</color> 효과를 <color=#f26c1c>3턴간</color> 부여한다.",
+        "description_sha256": "6ed1588354e5e0cf228ea0a1b02ec9c3db47665e9eb95dcd4610cd981fd485e8"
+      },
+      "206805": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 종료 시, 자신 <color=#f26c1c>주위 반경 3칸 안</color>에 적 유닛이 있으면 <color=#3487e0>일회용 보호막</color> <color=#f26c1c>1스택</color>을 얻는다.",
+        "description_sha256": "0a7fdef48843a11cd7252628ade3da312c67a671849f5bd82759861c9fed01ab"
+      },
+      "206806": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>벚꽃 스탬프</color> 보유 중인 적 유닛이 쓰러질 때, 자신의 공격력 <color=#f26c1c>+4%</color>, 최대 <color=#f26c1c>+20%</color>.",
+        "description_sha256": "d67dd8729cc22a7a6d8942e53bda638e2a69f825214e2213dc8bc5390f08efd9"
+      },
+      "206901": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시, 리몰딩 지수 <color=#f26c1c>1점</color>과 <color=#3487e0>작염</color> <color=#f26c1c>10점</color>을 얻는다.",
+        "description_sha256": "69488a6b3637017e81de742d73a8510326dcda3326254159309bf663870103f3"
+      },
+      "206902": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>프롤러·Ⅱ</color>의 패시브 스킬 <color=#3487e0>인화 펄스</color>이 피해를 줄 때, <color=#3487e0>불덩이</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다.",
+        "description_sha256": "71183f92ecc355dab056148929dd4fbb6bd79671e1eb37dbdd9d5aa45aac85e2"
+      },
+      "206903": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>프롤러·Ⅱ</color>이 존재할 때, 모든 아군 유닛이 주는 연소 피해 <color=#f26c1c>+7%</color>.",
+        "description_sha256": "7234d74ee7aaf45cd3a639ece5e992ea794aeaade6e09f53be56007e3ee8c936"
+      },
+      "206905": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 <color=#3487e0>이동 상승Ⅲ</color> 효과를 <color=#f26c1c>1턴간</color> 얻는다.",
+        "description_sha256": "94beaf327492a467230ac1b19c8b932a7b12f47a756da563a05e442c5ebb3b65"
+      },
+      "206906": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "시생물 일반 적 유닛이 행동 종료 시 <color=#3487e0>프롤러·Ⅱ</color> <color=#f26c1c>주위 반경 3칸 범위 안</color>에 있으면, 해당 유닛을 즉시 처치한다. (피해를 주지 않고 처치한다.)",
+        "description_sha256": "6f30168c56f653a60b283806b9719c68651ecfa1938e50f5deba71dfcfef64d3"
+      },
+      "207001": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "단일 피해를 줄 때, 대상을 <color=#f26c1c>2칸</color> 밀어내며, <color=#3487e0>이동 감소Ⅱ</color> 효과를 <color=#f26c1c>2턴</color>간 부여한다.",
+        "description_sha256": "cdaa002fc8a65fbf1c99d66ed7a216cc270daa0d4ca7445a51239819b873cf3f"
+      },
+      "207004": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>불스아이</color> 보유 중인 적이 쓰러질 때, 필드에서 현재 체력이 가장 높은 적 하나에게 <color=#3487e0>불스아이</color> 효과를 부여한다.",
+        "description_sha256": "bcc9049ab1c5b64b384abf49fc72337fec10ffd3d2885243431e04118e50ecb6"
+      },
+      "207005": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>불스아이</color> 보유자에게 주는 피해 <color=#f26c1c>+10%</color>, 동시에 중량탄 약점 공격으로 간주한다.",
+        "description_sha256": "1f78cde0f8e45509439638f9b2c4dda8938dc5e6855f2b9390f38b00e8ec1e1e"
+      },
+      "207006": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전체턴마다, <color=#3487e0>불스아이</color> 효과를 가진 대상이 행동 종료 시에만 <color=#3487e0>계획된 행동</color>을 1회 가한다. 이때 피해 계수와 안정 피해는 원래 수치의 일정 배수로 증가하며, 배수는 이번 턴에 <color=#3487e0>계획된 행동</color>을 발동한 횟수의 합이다.\n그리고 자신은 리몰딩 지수를 <color=#f26c1c>2점</color> 회복한다.\n턴당 최대 <color=#f26c1c>1회</color> 발동 가능.",
+        "description_sha256": "498a559fa922eb12d03167d645aeac4a176bbae3c9ee76ba9fe4448b39ea5a6b"
+      },
+      "207102": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "필드에 아군 <color=#3487e0>독장</color> 타일이 존재할 때, 모든 아군 유닛이 주는 산성 피해 <color=#f26c1c>+7%</color>.",
+        "description_sha256": "dbded6fe966374ff2322ff78c1dfbddfe8bd67721b9dfd04839ef8f6b0cfddf1"
+      },
+      "207103": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>도피</color>, <color=#3487e0>도발</color>, <color=#3487e0>유도</color>, <color=#3487e0>기절</color> 또는 <color=#3487e0>구속</color> 효과를 부여받으면 즉시 해당 효과를 해제한다. 전투 중 최대 <color=#f26c1c>1회</color> 발동. \n\n전투 시작 시 <color=#3487e0>방어 상승Ⅲ</color> 효과를 <color=#f26c1c>3턴간</color> 얻는다.",
+        "description_sha256": "93d7bec63b251d3a35f2f82014183a535c90fffc01f309fd5d918ee50dfc62bf"
+      },
+      "207104": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>“깜찍이”</color> 생성 시, 필드에서 체력이 가장 낮은 아군의 체력을 공격력 <color=#f26c1c>100%</color>만큼 치료하고 안정 지수를 <color=#f26c1c>2점</color> 회복시킨다. 턴당 최대 <color=#f26c1c>1회</color> 발동 가능.",
+        "description_sha256": "b22150a6f7499316023acc34fb7f166a4d4c9d755b50704e909af8dc824b0473"
+      },
+      "207105": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>“깜찍이”</color> 공격 전, 대상의 버프를 <color=#f26c1c>1개</color> 정화한다.",
+        "description_sha256": "e34ca99946f8266548d2b52a17fa2ac00498f6b369ae816992137af931930a33"
+      },
+      "207106": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>“깜찍이”</color> 생성 시, 그 위치에 <color=#3487e0>독장</color> 타일을 생성한다.",
+        "description_sha256": "7830259a318d5c17e5ba63d462a9259c6e3772daafe20a4aad3931d018f39f05"
+      },
+      "207201": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>페가수스</color>가 <color=#3487e0>협동 작전</color> 상태일 때, 자신과 <color=#3487e0>페가수스</color>가 주는 피해 <color=#f26c1c>+20%</color>.",
+        "description_sha256": "24423f6ad940ce5ea45524eba3a53ac1fe6eb70be882f4ed874aab6ea17906d1"
+      },
+      "207202": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>단일</color> 1스택당 추가로 치명률 <color=#f26c1c>+5%</color>.",
+        "description_sha256": "0f37edf07ae6790c6a0612d1568256760e24f2c90e39073d3baae0014a6c497a"
+      },
+      "207203": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>페가수스</color>가 <color=#3487e0>근접 방어 발칸</color> 시전 전, 대상의 버프를 <color=#f26c1c>1개</color> 정화한다.",
+        "description_sha256": "b4a29c78af17c552f21d64b255102ea2bf096d32c0722f2ed571d97355de5088"
+      },
+      "207204": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>페가수스</color>가 제어 효과에 면역이 된다.",
+        "description_sha256": "09887e626833a02ee9ada3901266632a02666d24f5ae2733f119a0da2627e664"
+      },
+      "207205": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>결승천리</color> 사용 후, <color=#f26c1c>4칸</color> <color=#3487e0>추가 이동</color>을 얻는다.",
+        "description_sha256": "1b549ec3070a8c873f5318c4c834b1d30afc9ee348d70229e4c9711f3db53a00"
+      },
+      "207206": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>페가수스</color>가 아닌 아군 <color=#3487e0>실체 소환물</color>이 공격 후, 자신은 리몰딩 지수를 <color=#f26c1c>1점</color> 얻는다. 유닛당 전체턴마다 최대 <color=#f26c1c>1회</color> 발동.",
+        "description_sha256": "0368d66f51a79e607976a14a9b41a811907c3dbb0e5f27b36bcb1ba09ab61847"
+      },
+      "207301": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 필드에 존재하는 전도 속성 인형 또는 도검을 사용하는 인형 <color=#f26c1c>하나</color>마다, 자신은 <color=#3487e0>응혈</color> <color=#f26c1c>1스택</color>을 얻는다(여러 조건을 만족하더라도 <color=#f26c1c>1회</color>만 적용).",
+        "description_sha256": "3ea243740f0f5ce3c894323823305ad6f35bf52659074c6fcd84cedeeb93f8da"
+      },
+      "207302": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>성혈의 각인</color> 효과를 보유한 아군 유닛이 액티브 공격 전, 공격 대상에게 <color=#3487e0>방어 감소Ⅱ</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "c7537cef199cd42930ec4a307fd2ceff825049d1a2c4983a13d8f57e6d24d145"
+      },
+      "207303": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>핏빛 문양</color> 공격 전 대상의 버프를 <color=#f26c1c>1개</color> 정화한다.",
+        "description_sha256": "4c5312aaaf03252eff2c1a5c1f4a830b72b2d970b6336c17b5fa269924252cde"
+      },
+      "207305": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신 이외 아군 유닛이 도검을 사용하여 공격한 후, 대상 <color=#f26c1c>주위 반경 1칸</color> 내에 <color=#3487e0>전압</color> 타일을 생성한다.",
+        "description_sha256": "726e7c5949edda7d70b86344ad8b43ebdc4610d01ea55dbc71a5bb58bc216c84"
+      },
+      "207401": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>전면 제압</color> 또는 <color=#3487e0>완벽 대응</color> 사용 후, <color=#f26c1c>6칸</color> <color=#3487e0>추가 이동</color>을 얻는다. 턴마다 최대 <color=#f26c1c>1회</color> 발동한다.",
+        "description_sha256": "a97fe189ec6b8d1b3588a91eba5478cd04a699a57a0533711467a2e41830127f"
+      },
+      "207402": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>역반 동화</color> 획득 시, 자신의 모든 디버프를 정화한다.",
+        "description_sha256": "c02bc1b9fc3a768d9c5e56668f11279241e758f9803b68691609768d62ecac01"
+      },
+      "207405": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신이 <color=#3487e0>엄호 지시</color> 상태일 때, 받는 피해 <color=#f26c1c>-20%</color>.",
+        "description_sha256": "7b8e40c37ccab7465eb46a8b29e13c334753af7d089f846fef543550f38c319f"
+      },
+      "207502": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>예언Ⅰ: 레조난티아</color> 획득 시, 일반 공격 <color=#3487e0>별의 추락</color>, 액티브 스킬 <color=#3487e0>재앙 공명</color>, 액티브 스킬 <color=#3487e0>프리즘 굴절</color>, 결전기 <color=#3487e0>운명 순환</color>의 사거리 <color=#f26c1c>+1칸</color>.",
+        "description_sha256": "f0c8926cce930ed01ad166c4f69a6ea1c02e8cad07c201d09bb0fb5511a94d05"
+      },
+      "207503": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>예언Ⅱ: 수페르니타스</color> 획득 시, 자신이 적을 처치하면 <color=#3487e0>은폐</color> 효과를 <color=#f26c1c>1턴간</color> 얻는다.",
+        "description_sha256": "9173620720ea835335c09509a00080ecfe5faf06c0f52e558c29a7335945e955"
+      },
+      "207504": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>예언Ⅰ: 레조난티아</color> 획득 시, 자신의 <color=#3487e0>행동 지원</color> 후 대상의 버프를 <color=#f26c1c>1개</color> 정화한다.",
+        "description_sha256": "c4a5bdf004e3e480ee9af37815d19871df4d2f1d1960967f7b8e22b086772591"
+      },
+      "207505": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>예언Ⅱ: 수페르니타스</color> 획득 시 이동력 <color=#f26c1c>+2칸</color>.\n\n액티브 스킬 <color=#3487e0>프리즘 굴절</color> 사용 후, <color=#f26c1c>4칸</color> <color=#3487e0>추가 이동</color>을 얻는다.",
+        "description_sha256": "6eefd2e82a3c50b5f49bd605868dbc3e42990ec2b6ab56f8782ba9f5a6034be4"
+      },
+      "207506": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>재앙 공명</color> 사용 시, 자신 <color=#f26c1c>주위 반경 4칸 이내</color>에 아군 유닛이 존재할 경우 <color=#3487e0>예언Ⅰ: 레조난티아</color> 효과를 얻고, 자신 <color=#f26c1c>주위 반경 4칸 이내</color>에 아군 유닛이 존재하지 않을 경우 <color=#3487e0>예언Ⅱ: 수페르니타스</color> 효과를 얻는다. <color=#3487e0>예언Ⅰ: 레조난티아</color>와 <color=#3487e0>예언Ⅱ: 수페르니타스</color> 효과는 동시에 <color=#f26c1c>1개</color>만 존재할 수 있다.",
+        "description_sha256": "a240c0b113c57553c412c2595b2021e47b8117ff3fc00227b98ccf343c580c94"
+      },
+      "207601": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 <color=#3487e0>광포 인자</color> <color=#f26c1c>2스택</color>을 얻는다.",
+        "description_sha256": "66f3f097b1d85da8bfa0b357c2e3083f43da759dae241186bcf4468f74de5379"
+      },
+      "207603": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시 자신 <color=#f26c1c>주위 반경 4칸 내</color>에 <color=#3487e0>서리밭</color> 타일을 <color=#f26c1c>2턴간</color> 생성한다.",
+        "description_sha256": "394fd8d3273525be98d4e0e062aded4866842b0368235de2021fdb336b48ce40"
+      },
+      "207606": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "아군 유닛(자신 제외)이 턴 외 공격 후, 자신에게 <color=#3487e0>화끈한 공세Ⅰ</color> 또는 <color=#3487e0>한빙 돌격</color> 효과가 없을 경우 해당 효과를 <color=#f26c1c>2턴</color>간 얻는다.",
+        "description_sha256": "d46e86fb6beb30f1365d0c831b3bf4ad9597feeabcbeed28e6ebd21022850ab0"
+      },
+      "207702": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>자아 호영</color>을 수동으로 조작할 수 있고 이동할 수 있다.",
+        "description_sha256": "68a987f8b75df203a05039d5fb01e71d881f0d832088d5456c0d4b382a525abb"
+      },
+      "207703": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "미틸이 행동 종료 시 탁류계 타일에 있을 경우 <color=#3487e0>이동 상승Ⅱ</color> 효과를 <color=#f26c1c>2턴</color>간 얻는다.",
+        "description_sha256": "87e70ebe4e745494b2d070e83d2cf0a5369b007f474b06d6ebe19d13c1e5f445"
+      },
+      "207704": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "미틸과 <color=#3487e0>호영</color>이 <color=#2caadb>탁류 피해</color>를 줄 때 대상에게 <color=#3487e0>감정 전염</color> 효과를 부여한다.",
+        "description_sha256": "8e7aea507a85e8e5f979460ccbf622b0c327b8edffbca20e0ea71d1996c8b0c4"
+      },
+      "207705": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 미틸은 <color=#3487e0>호영</color> 1개를 소환하며, 미틸과 해당 <color=#3487e0>호영</color>은 동시에 인형 및 소환물로 간주된다. 해당 <color=#3487e0>호영</color>은 스킬이 없으며 행동할 수 없다.",
+        "description_sha256": "cd5c6c3621b5f6a61c325f0deb3eec2649752b3b23d0439c699c11ff27607d93"
+      },
+      "207706": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "미틸 및 <color=#3487e0>호영</color>이 피해를 줄 때 자신이 탁류 타일 위에 있을 경우 주는 피해 <color=#f26c1c>+10%</color>, 탁류 타일 레벨이 <color=#f26c1c>1레벨</color> 높을수록 주는 피해가 추가로 <color=#f26c1c>+5%</color>.",
+        "description_sha256": "51ca4ecdeb3cd9528058ed8c72120804871033d0417ad5b845ec55a4bd6cc6ce"
+      },
+      "207803": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "쓰러질 때 자신 <color=#f26c1c>주위 반경 6칸 내</color>의 모든 적 유닛에게 공격력 <color=#f26c1c>500%</color> 고정 피해와 <color=#f26c1c>3점</color> 안정 피해를 주고, <color=#3487e0>독장</color> 타일을 생성하며 <color=#3487e0>최후의 물어뜯기</color> 효과를 <color=#f26c1c>2턴</color>간 부여한다.\n보스가 아닌 유닛에게는 추가로 최대 체력 <color=#f26c1c>300%</color> 만큼의 고정 피해를 준다.",
+        "description_sha256": "b32d784624a8218b44baa8b31f1070441038c4488ec15f3a8474dff0c89d79c8"
+      },
+      "207804": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시 자신 <color=#f26c1c>주위 반경 1칸 내</color>에 <color=#3487e0>독장</color> 타일을 <color=#f26c1c>2턴간</color> 생성한다.",
+        "description_sha256": "ecb8065855de1dbd144bfbc719f7c3a5dd9740a1091834e94123aa2bbb069ee6"
+      },
+      "207806": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 체력이 가장 높은 적 유닛에게 <color=#3487e0>후각 마킹</color> 효과를 <color=#f26c1c>2턴간</color> 부여한다.",
+        "description_sha256": "26484c046e3c17e646a9adcbf683e9b1fd4203dfa706494d966babfb1cb95313"
+      },
+      "207901": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 <color=#3487e0>운동 에너지 회수</color>와 <color=#3487e0>승격</color> 효과 <color=#f26c1c>2스택</color>을 <color=#f26c1c>3턴간</color> 얻는다.\n<color=#3487e0>크립터</color> 소환 시 <color=#3487e0>크립터</color>가 <color=#3487e0>운동 에너지 회수</color> 효과를 <color=#f26c1c>3턴간</color> 얻는다.",
+        "description_sha256": "7b8acdba4990bdb85e3d73655b4238b1611b45d5e5b11155f485e5c352be6f07"
+      },
+      "207902": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>크립터</color>가 쓰러질 피해를 받았을 때, 전체턴 종료 시까지 체력이 1 미만으로 떨어지지 않는다. 쿨타임 <color=#f26c1c>2개 전체턴</color>.",
+        "description_sha256": "1c5c91a16661dd2b5fa05e4278cb11d8220f1c8aaf1d061a2846f89d3f208ef1"
+      },
+      "207903": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>크립터</color>가 액티브 스킬을 사용하기 전 적 대상의 버프를 <color=#f26c1c>1개</color> 정화한다.",
+        "description_sha256": "de11a5ee6d0d405b5f5df098340496b53cdaf850f9be68a68a4e75b52b588e65"
+      },
+      "207904": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시 자신이 <color=#3487e0>승격</color> <color=#f26c1c>5스택</color> 보유 중일 경우, 자신의 이동계 디버프와 명령 금지 효과를 정화한다.",
+        "description_sha256": "58d529e4b0078a47dc1543f013b024952c953ba55ef8cbe82168299c5c88e313"
+      },
+      "207905": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신과 <color=#3487e0>크립터</color>가 일반 공격 또는 액티브 스킬을 시전하기 전, 적에게 <color=#3487e0>방어 감소Ⅱ</color> 효과를 <color=#f26c1c>2턴간</color> 부여한다.",
+        "description_sha256": "563cf8d8cb45f63ea3f275b23a743d4df49499e974665193e264d5c1dec5e8c0"
+      },
+      "207906": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>크립터</color>가 <color=#3487e0>S 기어</color> 또는 <color=#3487e0>S+ 기어</color> 상태일 때, 적 유닛이 <color=#f26c1c>1기</color> 쓰러질 때마다 <color=#3487e0>크립터</color>의 공격력 <color=#f26c1c>+4%</color>, 최대 <color=#f26c1c>+20%</color>.",
+        "description_sha256": "2f5db62dd5da2902f827ac531ff406be9c6f4f2962c6b1daa7c4c000da24b5ce"
+      },
+      "901008": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "공격력 +4%\n액티브 공격으로 적 처치 시, 자신이 <color=#3487e0>통찰</color> 효과를 가지고 있으면, <color=#3487e0>추가 이동</color> <color=#f26c1c>3칸</color>을 얻는다.",
+        "description_sha256": "a12f66423e95649e18531af9ebdf16fa22bf5fc2e122d50f3a97e47cd662d697"
+      },
+      "901013": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "치명률 +5%\n단일 피해를 준 후, 대상에게 <color=#3487e0>통전</color> 효과를 <color=#f26c1c>1턴간</color> 부여한다. 턴당 최대 <color=#f26c1c>2회</color> 적용.",
+        "description_sha256": "63552bcaa859145f35bdf5257b6193fe9594a8f06e53f94fabab3e58f6ecc678"
+      },
+      "901017": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "최대 체력 +4%\n<color=#3487e0>엄호</color> 보유 시, 위치 변경 효과를 <color=#f26c1c>1회</color> 무시한다. 쿨타임 <color=#f26c1c>1턴</color>.",
+        "description_sha256": "0358a8e418a3fd46b747f62146bd2e058e7795eca740cd34c7b21772a35fcd95"
+      },
+      "901033": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "공격력 +5%\n<color=#3487e0>통찰</color> 보유 시 주는 피해 <color=#f26c1c>+7%</color>.",
+        "description_sha256": "b289759d14389ca744c4e7aa0793631e033ca4c7be8ef1014a91dd5796e720d0"
+      },
+      "901039": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "방어력 +5%\n체력이 <color=#f26c1c>80%</color> 미만일 때 자신의 최대 체력 <color=#f26c1c>15%</color>를 회복하고 <color=#3487e0>방어 상승Ⅲ</color> 효과를 <color=#f26c1c>2턴 간</color> 얻는다. 전투마다 최대 1회 적용.",
+        "description_sha256": "6d36cb23569e553c8b929c91e05c875b1ccf12c7315b8c3f9634f2a60d3fe6e0"
+      },
+      "901047": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "최대 체력 +5%\n턴 시작 시, 자신의 안정 지수가 가득 차 있지 않을 경우 <color=#3487e0>지속 안정화Ⅱ</color> 효과를 <color=#f26c1c>1턴</color> 간 얻는다.",
+        "description_sha256": "f2bedf0b7867734de6aba6940b80c0025cf72a5251e32bc8a2f0b871f545149e"
+      },
+      "901048": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "치명률 +5%\n<color=#3487e0>턴 외 공격</color>으로 연소 피해를 줄 때, 주는 피해 <color=#f26c1c>+10%</color>.",
+        "description_sha256": "39d2669df89c4461776f0d4eb0e6865bce08fc55542cad1d3371608c73cad18b"
+      },
+      "901057": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "공격력 +5%\n자신이 <color=#3487e0>보호막</color>계 효과를 보유 중일 경우 주는 위상 피해 <color=#f26c1c>+10%</color>.",
+        "description_sha256": "e08e1bc03a92b5851e0e96f07e1caabae30d1753ace7a494187b67deb8083b0d"
+      },
+      "901072": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "최대 체력 +5%\n자신의 <color=#3487e0>실체 소환물</color>이 주는 피해 <color=#f26c1c>+10%</color>.",
+        "description_sha256": "c121b0ba064bc946840bc2e591a290cb8a391d96be3934a40485e813fba0479a"
+      },
+      "921008": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, 사거리 안에서 체력이 가장 높은 적에게 <color=#3487e0>추모 예언</color> 표식을 부여한다.",
+        "description_sha256": "b5711e331a24dde453cf5ba08fb423b46f6617a2134f99b258e0a553eee47c0f"
+      },
+      "921009": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>행동 지원</color> 시, 공격하는 아군을 공격력 <color=#f26c1c>50%</color>만큼 치료하고, 안정 지수를 <color=#f26c1c>1점</color> 회복시킨다.",
+        "description_sha256": "faedf1f9489bbb8c9c1f5877d062dc3aaf1ab3131702611cc6ae56619f72fc8e"
+      },
+      "921013": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "결전기 <color=#3487e0>헌팅 플랜</color>을 사용 후 자신은 <color=#3487e0>필승의 광명</color> 효과를 <color=#f26c1c>3턴간</color> 얻는다. \n액티브 스킬 <color=#3487e0>도약 추격</color>을 사용 후, <color=#3487e0>추가 스킬</color> 발동 시 액티브 공격의 피해 계수 <color=#f26c1c>+100%</color>. \n전체 턴 중 소모한 리몰딩 지수 <color=#f26c1c>1점</color>마다, 다음 전체 턴 동안 공격력 <color=#f26c1c>+5%</color>, 최대 <color=#f26c1c>+30%</color>.",
+        "description_sha256": "8d56accee0577182e09e21f0dadfce83a8ada8887f3a740e63df521c6354f323"
+      },
+      "921015": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "공격이 대상의 방어력을 <color=#f26c1c>15%</color>무시한다. 대상이 이동 디버프를 보유한 경우, 추가로 <color=#f26c1c>15%</color> 무시한다. \n액티브 스킬 <color=#3487e0>전력 퍼포먼스</color> 사용 시, 대상에게 <color=#3487e0>기절</color>, <color=#3487e0>연약화Ⅱ</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "68826b70b9a9d1656df81669498677796d0459ed80dc02fa74f533a00b8c8c5a"
+      },
+      "921017": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>완벽 엄호</color> 사용 시, 자신은 <color=#3487e0>절대방어</color> 효과를 얻는다.",
+        "description_sha256": "a95af899290888bf698753612e94e030eee77c6191084ebb9c12bf25daba9ac6"
+      },
+      "921021": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#8679e8>산성 피해</color>를 줄 때 대상이 가진 디버프 <color=#f26c1c>1개</color>마다, 대상에게 주는 피해 <color=#f26c1c>+5%</color>, 최대 <color=#f26c1c>+25%</color>. \n결전기 <color=#3487e0>다중 컴파일</color>로 맞힌 적을 자신 쪽으로 <color=#f26c1c>2칸</color> 끌어당긴다. \n<color=#f26c1c>한 전체 턴</color> 중, <color=#3487e0>행동 지원</color>을 <color=#f26c1c>2회</color> 가할 때마다, 다음 <color=#3487e0>행동 지원</color>은 대상을 중심으로 <color=#f26c1c>3×3칸 범위 안</color> 모든 적에게 공격력 <color=#f26c1c>50%</color> 범위 <color=#8679e8>산성 피해</color>와 <color=#f26c1c>2점</color>의 안정 피해를 주는 것으로 변한다.",
+        "description_sha256": "c832b16132c5f103a0ea26dfd8e22d40c6077007755beed93a7f8d4fa7c918cd"
+      },
+      "921022": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>긴급 지원</color>가 주는 피해가 <color=#e67129>연소 피해</color>로 변한다.",
+        "description_sha256": "da5428595cf75e7335ba9f9b4a6299d872f1affc02d6b479ba891eb11b810eb6"
+      },
+      "921023": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "아군 유닛이 <color=#42cce0>빙결 피해</color>를 줄 때 <color=#3487e0>한빙의 축복</color> 효과를 <color=#f26c1c>1스택</color> 얻고, 모든 아군 유닛이 주는 <color=#42cce0>빙결 피해</color> <color=#f26c1c>+5%</color>, 최대 <color=#f26c1c>+15%</color>.\n자신의 단일 공격이 주는 피해가 <color=#42cce0>빙결 피해</color>로 변하고 대상의 방어력을 <color=#f26c1c>30%</color> 무시하며, 적에게 주는 <color=#42cce0>빙결 피해</color> <color=#f26c1c>+30%</color>. \n전투 시작 시, 자신 외에 초기 공격력이 가장 높은 아군 인형 <color=#f26c1c>2명</color>이 주는 피해 <color=#f26c1c>+10%</color>, 주는 <color=#42cce0>빙결 피해</color> <color=#f26c1c>+10%</color>.",
+        "description_sha256": "1e2aa3e020eadef8201881d460cc8b1922e5531c92b7cc0e574e7e9da03bfd9e"
+      },
+      "921026": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 공격 후 대상에게 <color=#3487e0>기절</color> 효과를 <color=#f26c1c>2턴</color>간 부여한다. \n이번 전투에서 이 효과를 적용한 대상에게 다시 적용할 경우 <color=#3487e0>기절</color>은 <color=#f26c1c>1턴</color>만 지속된다.",
+        "description_sha256": "ac11b923700f4bc528d46581b2efba4f626683cac724f9e64fca50eee670c1c5"
+      },
+      "921027": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>행동 지원</color>으로 주는 피해가 <color=#e67129>연소 피해</color>로 변하고, 연소계 디버프를 가진 적에게 주는 피해 <color=#f26c1c>+15%</color>.",
+        "description_sha256": "33c8a49d1a92e934284ae56e041461ac8b82e35888f6f3e725e1ccf319ec5419"
+      },
+      "921028": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 및 결전기 <color=#3487e0>오후의 티타임</color>을 사용 후, 자신에게 <color=#3487e0>따끈한 차 한잔</color> 효과를 <color=#f26c1c>2개 전체 턴</color> 동안 부여한다.\n액티브 스킬 <color=#3487e0>주케로 스페셜</color>을 사용한 후 모든 아군 유닛에게 <color=#3487e0>완벽 수호</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다. \n아군 유닛이 <color=#e67129>연소 피해</color>를 주고, 자신이 지원 공격을 가할 때 리몰딩 지수를 <color=#f26c1c>1점</color> 얻는다. 턴당 최대 <color=#f26c1c>1회</color> 발동.",
+        "description_sha256": "f1cc99e5d9fdebff304984cfda3ff389dd500eb0362886bf0cfc7ccc4413e642"
+      },
+      "921029": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>반격</color>으로 주는 피해가 <color=#2caadb>탁류 피해</color>로 변한다.\n탁류계 타일 반응을 일으킬 경우, 더는 그 타일을 소모하지 않는다. \n<color=#3487e0>반격</color>을 1회 가할 때마다, 자신이 받는 피해 <color=#f26c1c>-5%</color>, 최대 <color=#f26c1c>-30%</color>, <color=#f26c1c>2턴</color>간 지속.",
+        "description_sha256": "77a33581e7f890378bce759ca5c33c1220c6b533c0340b0acbe02b29ddbfe1ee"
+      },
+      "921032": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "보유한 영구 <color=#3487e0>조율</color> <color=#f26c1c>1스택</color>마다, 공격 시 대상의 방어력을 <color=#f26c1c>10%</color> 무시한다. \n행동 종료 시 <color=#3487e0>조율</color>을 <color=#f26c1c>2스택</color> 얻고, 보유한 영구 <color=#3487e0>조율</color> <color=#f26c1c>1스택</color>마다, 리몰딩 지수를 <color=#f26c1c>1점</color> 얻는다.",
+        "description_sha256": "d359a8b168a1a4b8d6cfd9967b0ef0f1e4a69ed066d79c40f0e990c3be006e66"
+      },
+      "921033": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "아군 유닛이 적에게 <color=#3487e0>마비</color>를 부여하려 할 때, 모신나강이 대상에게 <color=#3487e0>파지직</color> 효과를 <color=#f26c1c>1턴 간</color> 부여한다. 각 전체턴마다 최대 <color=#f26c1c>1회</color> 적용.",
+        "description_sha256": "8468151ed3a82aea8b863f4fc0c2be1ceccd65e1bd8be63687de70c15f18eea9"
+      },
+      "921034": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>매복</color>의 치명피해 <color=#f26c1c>+30%</color>. \n결전기 <color=#3487e0>철벽 치기</color> 사용 시 <color=#3487e0>추가 스킬</color>을 얻으며, 이번 턴 액티브 스킬 <color=#3487e0>냉혹한 저격</color>으로 소모한 리몰딩 지수를 돌려받고, 공격 대상이 보스 유닛일 경우 공격하기 전 대상에게 <color=#3487e0>당분 과다</color> 효과를 <color=#f26c1c>2턴</color>간 부여한다.",
+        "description_sha256": "c1dadeb06dd912a69ce989ecd24cd1bbf03d7d3282cb8cf2d7aa515fdabb3f08"
+      },
+      "921035": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "적 유닛이 안정 붕괴될 때, 강우의 공격력 <color=#f26c1c>90%</color>만큼의 <color=#d4ae08>전도 피해</color>를 받는다 (<color=#3487e0>음전하</color>의 효과는 발동하지 않는다).\n<color=#3487e0>강전하 증강</color> <color=#f26c1c>3스택</color>을 가진 아군이 피해를 줄 때, 대상이 가진 <color=#3487e0>약전하 겹침</color> <color=#f26c1c>1스택</color>마다 아군 유닛의 치명률 <color=#f26c1c>+2%</color>, 치명피해 <color=#f26c1c>+3%</color>.",
+        "description_sha256": "1c77b46f8587bd394e0d382bde8388899cae8b6f08fe1661b181b6dc306c631a"
+      },
+      "921039": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>행동 지원</color>으로 주는 피해가 <color=#42cce0>빙결 피해</color>로 변한다. \n아군 유닛이 <color=#3487e0>서리 보호막</color> 보유 중일 시 주는 빙결 피해 <color=#f26c1c>+15%</color>, 턴 시작 시 안정 지수를 <color=#f26c1c>4점</color> 회복한다. \n아군 유닛이 공격하기 전 <color=#3487e0>서리 보호막</color>이 없을 경우 수오미가 즉시 <color=#3487e0>서리 보호막</color>을 <color=#f26c1c>2턴 간</color> 부여한다. 피해 흡수량은 수오미 초기 공격력의 <color=#f26c1c>60%</color>이며, 대상의 최대 체력 <color=#f26c1c>100%</color>를 넘을 수 없다. 결전기 <color=#3487e0>설역의 빛</color>을 사용할 때, 적 대상에게 <color=#3487e0>얼음 봉인</color> 효과를 <color=#f26c1c>2턴 간</color> 부여한다.",
+        "description_sha256": "b2cac4a4e6e7fcc7368b099a5dc5a4bb081bb1e38599fabd7eda2ca97de914f4"
+      },
+      "921040": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "시티 가디언이 주는 피해 <color=#f26c1c>+50%</color>.\n시티 가디언이 존재할 때, 모든 아군 소환물이 주는 피해 <color=#f26c1c>+30%</color>, 행동 종료 시 <color=#3487e0>피해차감Ⅲ</color> 효과를 <color=#f26c1c>1턴간</color> 얻는다.\n\n액티브 스킬 <color=#3487e0>호흡 맞춰 돌파</color>의 리몰딩 소모량 <color=#f26c1c>-3점</color>, 발동 시 시티 가디언은 <color=#3487e0>강철 주조</color> <color=#f26c1c>2스택</color>을 얻는다.",
+        "description_sha256": "c3230ac0c0cd22c6caf60f1c4ca0956e46350dee1ef1da8927ae0aa1a7e7a7e3"
+      },
+      "921042": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자동 포탑이 행동 종료 시 피해를 주지 못했을 경우, 안도리스는 리몰딩 지수를 <color=#f26c1c>2점</color> 회복한다.\n자동 포탑이 <color=#3487e0>음전하</color> 보유자에게 공격하기 전 자신의 공격력 <color=#f26c1c>+50%</color>.\n\n<color=#3487e0>양전하</color> 보유자인 아군 유닛이 피해를 받을 때, 안도리스가 분담하는 피해량이 <color=#f26c1c>65%</color>로 상승하고, 아군 유닛 대신 피해를 받은 후 모든 아군 유닛이 가진 <color=#3487e0>둔감함</color> 1스택마다, 안도리스는 자신의 최대 체력 <color=#f26c1c>0.5%</color>만큼 회복한다.\n\n안도리스가 행동 종료 시, 자신에게서 가장 가까운 아군 인형에게 <color=#3487e0>양전하</color> 효과를 <color=#f26c1c>3턴</color>간 부여한다.",
+        "description_sha256": "b33c159c3d5d24998e4c1eb250ef3ef45ada11e52d1716814d0a18fef4527030"
+      },
+      "921043": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>상처</color> 보유자에게 피해를 줄 때, 대상의 방어력을 <color=#f26c1c>50%</color> 무시하고, 공격력 <color=#f26c1c>+15%</color>.\n결전기 <color=#3487e0>그리고 아무도 없었다</color>를 사용한 후, 대상에게 <color=#3487e0>열상</color> <color=#f26c1c>2스택</color>을 부여한다. 도끼 투척 또는 풍차베기 사용 후, 대상에게 <color=#3487e0>이동 무력화</color> 효과를 <color=#f26c1c>1턴</color>간 부여한다.",
+        "description_sha256": "bf0885c8802b570f08dbc5fd620002c273704895a02aa8175ea33554890ec025"
+      },
+      "921045": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>폴짝 다람쥐</color>의 피해가 <color=#d4ae08>전도 피해</color>로 변하고, 이번 공격의 치명피해가 필드의 <color=#3487e0>양전하</color> 개수 × <color=#f26c1c>5%</color>만큼 상승한다. 최대 <color=#f26c1c>+25%</color>. \n액티브 스킬 <color=#3487e0>폭렬 도토리</color>와 결전기 <color=#3487e0>호핑 아크</color> 사용 시, 소모한 이동력이 <color=#f26c1c>10점 미만</color>일 경우 <color=#f26c1c>10점</color> 소모한 것으로 취급한다.",
+        "description_sha256": "0bcfef17b3260eda186225ab30b9dc7f74a22fa801c1e5be94350efac9692ca6"
+      },
+      "921047": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>어디든지 보듬길</color>의 효과가 모든 아군 유닛에게 적용된다.\n\n결전기 <color=#3487e0>수호의 길</color> 사용 후 대상 주변에 <color=#3487e0>엘신</color>을 소환한다. \n\n<color=#3487e0>엘신</color>이 존재할 경우, 아군 실체 소환물이 입히는 피해 <color=#f26c1c>+50%</color>. \n\n다른 아군 실체 소환물 또는 <color=#3487e0>타리스</color>가 <color=#2caadb>탁류 피해</color>를 <color=#f26c1c>1회</color> 줄 때마다 대상에게 <color=#3487e0>젖음</color> <color=#f26c1c>1스택</color>을 부여한다.\n\n<color=#3487e0>엘신</color>의 패시브 스킬 <color=#3487e0>쪼기</color> 발동 시 <color=#3487e0>젖음</color>를 소모하며, 소모한 <color=#f26c1c>1스택</color>마다 <color=#3487e0>쪼기</color>의 피해 계수 <color=#f26c1c>+5%</color>.",
+        "description_sha256": "9da3a717d08bdb6cef022a8a2ca7924a18186c80d19a4fd156100f55d1d1423e"
+      },
+      "921048": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>긴급 지원</color>의 계수가 <color=#f26c1c>30%</color> 상승하고, 피해를 줄 때 대상의 방어력을 <color=#f26c1c>15%</color> 무시한다.\n\n<color=#3487e0>긴급 지원</color>을 1회 가할 때마다, 자신은 <color=#3487e0>냄비 기운</color> 1스택을 <color=#f26c1c>2개 전체 턴</color> 동안 얻는다.\n\n<color=#3487e0>그을음</color> 보유자는 쓰러질 때, <color=#f26c1c>주위 반경 3칸 범위 안</color>의 모든 아군 유닛에게 추화 공격력 <color=#f26c1c>130%</color> 범위 <color=#e67129>연소 피해</color>를 준다.\n\n액티브 스킬 <color=#3487e0>하늘 높이 비상</color>이 피해를 줄 때, 대상 <color=#f26c1c>주위 반경 1칸 범위</color>에 <color=#3487e0>소각</color> 타일를 <color=#f26c1c>2턴간</color> 생성한다.",
+        "description_sha256": "845da837aa9aa9de40ef8c530ee8ebcae871d06ecef92be7c31a1eecfda310d1"
+      },
+      "921050": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "안정 붕괴된 대상에게 주는 탁류 피해 <color=#f26c1c>+45%</color>. \n패시브 스킬 <color=#3487e0>십면매복</color> 효과로 정식추를 골라 도약한 후 사거리 안에서 가장 가까운 적에게 공격력 <color=#f26c1c>80%</color> <color=#2caadb>탁류 피해</color>와 <color=#f26c1c>2점</color> 안정 피해를 주고, <color=#3487e0>습기</color> 효과를 <color=#f26c1c>2턴</color> 부여한다. 자신은 리몰딩 지수를 <color=#f26c1c>1점</color> 얻는다.",
+        "description_sha256": "2944aa995afcf178b8122c0326247e277864fe7b608826d845636b716fc9d018"
+      },
+      "921051": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 <color=#3487e0>몽유</color> 상태가 되고 <color=#3487e0>각성 명령</color> 스킬을 새로 얻는다.\n턴 시작 시 <color=#3487e0>몽유</color> 상태일 경우, 자신의 리몰딩 지수를 전부 소모해서 <color=#3487e0>꿀잠 세트</color> 효과를 <color=#f26c1c>2턴간</color> 최대 스택으로 얻는다. 소모한 리몰딩 지수 <color=#f26c1c>1점</color>마다, 자신의 디버프를 <color=#f26c1c>1개</color> 정화하고, 모든 아군 유닛에게 <color=#3487e0>꿈속 흥분</color> <color=#f26c1c>1스택</color>을 <color=#f26c1c>1개 전체 턴 동안</color> 부여한다.\n행동 종료 시 <color=#3487e0>몽유</color> 상태일 경우, 자신이 가진 <color=#3487e0>꿀잠 세트</color> <color=#f26c1c>1스택</color>마다, 자신에게서 가장 가까운 적에게 <color=#3487e0>잠꼬대 유탄</color> 공격을 <color=#f26c1c>1회</color> 가한다. 그리고 모든 아군 유닛의 체력을 미슈티 공격력 <color=#f26c1c>10%</color>만큼 치료하고 안정 지수를 <color=#f26c1c>1점</color> 회복시킨다.",
+        "description_sha256": "31b0ba55ea0a2edcf6c9fd1e070e8ddff14bac28e1df7eeb9e69f285a91ba82a"
+      },
+      "921052": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시 <color=#3487e0>터스크</color>를 소환해 동행한다.\n<color=#3487e0>강산 주입</color>의 효과가 발동할 때, 보유한 <color=#3487e0>호승심</color> <color=#f26c1c>1스택</color>마다 <color=#3487e0>강산 주입</color>의 피해 계수가 추가로 <color=#f26c1c>+1%</color>.",
+        "description_sha256": "efa5ebf02cd9c4d387e1c963aa24a2a89bb89e97d1ce1b3de6bc94ed1a19d60e"
+      },
+      "921053": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "일반 공격이 2회 공격으로 변한다. \n<color=#3487e0>공격적 투자</color> 효과는 더 이상 받는 치료 효과를 감소시키지 않는다.\n보유한 <color=#3487e0>공격적 투자</color> <color=#f26c1c>1스택</color>마다, 자신 외의 모든 아군 유닛이 받는 피해 <color=#f26c1c>-5%</color>.\n패시브 스킬 <color=#3487e0>수익 극대화</color>의 효과 수정: 자신 외의 아군 유닛이 <color=#e67129>연소 피해</color>를 줄 때 자신은 리몰딩 지수를 얻는다.",
+        "description_sha256": "c1cde25020892449e0799b30a43d4b4bed38f45051d309d6bc5f9a7ff7fc19bb"
+      },
+      "921054": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "결전기 <color=#3487e0>치명적 하이라이트</color> 사용 후, 액티브 스킬 <color=#3487e0>사뿐한 턴</color> 또는 <color=#3487e0>열정적인 공명</color>을 사용 시, 자신과 선택한 대상을 제외한 공격력이 가장 높은 아군 유닛 <color=#f26c1c>2기</color>에게 해당 스킬을 시전한다. 그리고 이번 턴에 더 이상 이 두 스킬을 사용하지 않는다 .\n\n패시브 물리 피해를 줄 때, <color=#3487e0>절대 안 져</color> 효과가 적용된다. 아군 유닛이 위상 피해를 줄 때도 이 효과가 무효화되지 않는다.\n\n모든 아군 유닛이 받는 치료 효과 <color=#f26c1c>+50%</color>.\n\n전투 시작 시 필드에 존재하는 물리 속성 아군 유닛 <color=#f26c1c>하나마다</color>, 모든 아군 유닛이 주는 물리 피해 <color=#f26c1c>+3%</color>, 최대 <color=#f26c1c>+15%</color>.",
+        "description_sha256": "cef77c40b88e362780a07ab75e14612dffe6ae00e0b9f971d5479c723aadaf09"
+      },
+      "921055": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "행동 종료 후, <color=#3487e0>정기</color> <color=#f26c1c>1스택</color>을 얻는다.\n\n쿨리치가 <color=#3487e0>반격</color>을 <color=#f26c1c>1회</color> 가할 때마다 니키타의 리몰딩 지수를 <color=#f26c1c>1점</color> 회복시킨다.\n\n<color=#3487e0>쿨리치의 충성</color>의 사거리 <color=#f26c1c>+2칸</color>.",
+        "description_sha256": "ed4e126ea237eaa2db4b643151e2e54749aeb84d94b0d520667a8dc5a3514405"
+      },
+      "921056": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "패시브 스킬 <color=#3487e0>여우의 계략</color>으로 발동한 <color=#3487e0>긴급 지원</color>과 액티브 스킬 <color=#3487e0>초전도 섬격</color>의 사거리가 <color=#f26c1c>9칸</color>으로 확장되며, <color=#3487e0>긴급 지원</color>의 횟수 <color=#f26c1c>+1회</color>.\n전투 시작 시, 필드에 존재하는 아군 전도 속성 인형 하나마다 자신이 주는 전도 피해가 <color=#f26c1c>+2%</color>, 안정 피해 <color=#f26c1c>+1점</color>.\n<color=#3487e0>음전하</color> 보유 중인 적을 공격할 때, 치명타 피해 <color=#f26c1c>+7%</color>, 대상이 안정 붕괴 상태일 경우 추가로 <color=#f26c1c>+7%</color>.",
+        "description_sha256": "8b3a5d9fb8e9918842bdc0f1164e1a5d5e950e6336ed1f8b58727dc1ab4bd27f"
+      },
+      "921057": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신이 <color=#3487e0>찬란한 승화</color>를 보유 중일 경우, 일반 공격 <color=#3487e0>울트라 샷</color> 사용 후 <color=#3487e0>추가 스킬</color>을 얻는다. 턴당 최대 <color=#f26c1c>1회</color> 발동.\n\n액티브 스킬 <color=#3487e0>반짝이는 기억</color> 사용 시 혹은 적 <color=#3487e0>심층 통찰</color> 보유자가 아군 유닛에 의해 처치될 시, <color=#3487e0>약점 판명</color> <color=#f26c1c>3스택</color>을 얻는다.\n\n액티브 공격 전, 자신 <color=#f26c1c>주위 반경 2칸 내</color>에 <color=#3487e0>서리밭</color> 타일을 <color=#f26c1c>2턴</color>간 생성한다.",
+        "description_sha256": "4b77bd435c8489549fd263a04697c35f3fe084916b6eb3904fced79ac0e2cdd0"
+      },
+      "921058": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>우산 씌우기</color> 효과 강화: 방어력 감소량 <color=#f26c1c>+6%</color>. \n\n레이니가 <color=#3487e0>승리의 프로토콜</color>, <color=#3487e0>공방 연산</color> 또는 <color=#3487e0>연산력 압박</color>을 사용할 때, \n또는 페르소나가 <color=#3487e0>망설임의 투사</color>, <color=#3487e0>진격 추론</color> 또는 <color=#3487e0>연산력 오버클럭</color>을 사용할 때, \n레이니의 리몰딩 지수 <color=#f26c1c>1점</color>마다 레이니와 페르소나의 치명피해 <color=#f26c1c>+15%</color>. \n\n페르소나가 존재할 때, 레이니와 페르소나의 이동력 <color=#f26c1c>+2칸</color>.",
+        "description_sha256": "79617dac5c6046ca374f2bd563bcea998b8b5555bf5b644c1b903612dc2f0a28"
+      },
+      "921059": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "전투 시작 시, <color=#3487e0>당 충전</color> <color=#f26c1c>5스택</color>을 얻는다.\n\n결전기 <color=#3487e0>당분 과섭취</color>가 적 유닛이 보유한 산성 디버프 효과를 발동시킬 때, 대상이 받는 피해 <color=#f26c1c>+50%</color>.\n\n액티브 스킬 <color=#3487e0>과격 붕해</color>의 피해 계수가 추가로 <color=#f26c1c>+65%</color>, 주는 안정 피해가 추가로 <color=#f26c1c>+2점</color>.\n\n<color=#3487e0>허니 트랩</color> 효과가 주는 피해 <color=#f26c1c>+100%</color>, 주는 안정 피해는 <color=#f26c1c>3점</color>으로 증가.",
+        "description_sha256": "6eb366db3bb07ea167c93f2bc32e9fe606fdc185ad273f5ea4f272d3ad6b0d2c"
+      },
+      "921060": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>칼날 공명</color> 보유 시, 자신이 주는 피해 <color=#f26c1c>+30%</color>. \n\n액티브 공격 후 <color=#f26c1c>주위 반경 8칸 내</color>에서 가장 가까운 적에게 공격력 <color=#f26c1c>100%</color> 근접 <color=#8679e8>산성 피해</color>를 1회 준다.\n\n자신이 턴 외 피해를 준 후 대상에게 <color=#3487e0>첨단 공포증</color> <color=#f26c1c>3스택</color>을 <color=#f26c1c>2턴</color>간 부여한다.",
+        "description_sha256": "71d9b80ca3dcfc41aacf89b857fad5dfd0e67e037c7435b19f53d85b75927798"
+      },
+      "921061": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "결전기 <color=#3487e0>폭발노도</color> 사용 후 액티브 스킬 <color=#3487e0>보강 프로토콜</color> 또는 <color=#3487e0>철거 프로토콜</color>이 쿨다운 중이 아닐 경우, 해당 액티브 스킬을 사용할 수 있다. \n결전기 <color=#3487e0>폭발노도</color>의 리몰딩 지수 소모량이 <color=#f26c1c>4점</color>으로 감소한다.\n\n<color=#3487e0>성능 돌파</color> 스택 수에 따라 <color=#3487e0>조립체</color>가 추가 효과를 얻는다:\n<color=#f26c1c>0스택</color>: 바틸다가 리몰딩 지수를 <color=#f26c1c>4점</color> 얻을 때마다, <color=#3487e0>조립체</color>가 자신 <color=#f26c1c>주위 반경 5칸 내</color> 모든 아군 유닛의 디버프를 <color=#f26c1c>1개</color> 정화한다.\n<color=#f26c1c>2스택</color>: <color=#3487e0>조립체</color> <color=#f26c1c>주위 반경 5칸 내</color> 모든 아군 유닛의 방어력 <color=#f26c1c>+20%</color>, 중첩 불가.\n<color=#f26c1c>5스택</color>: 결전기 <color=#3487e0>폭발노도</color> 사용 시 <color=#3487e0>조립체</color>가 효과 범위 내에 있다면, 패시브 스킬 <color=#3487e0>스패너 교정</color>의 <color=#3487e0>조립체</color> 사망 시 피해 효과를 발동한다. <color=#3487e0>성능 돌파</color> 1스택당 사망 시 주는 피해 계수 <color=#f26c1c>+20%</color>.",
+        "description_sha256": "9c2d1ed6dfeb794c64b33164ec009167885a4d0710f7d3b0bf1afde0351ddc53"
+      },
+      "921062": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#3487e0>양철 호위대</color> 부여 후, 필드 위 아군 연소 인형이 <color=#f26c1c>4기 이상</color> 존재할 경우, <color=#3487e0>양철 호위대</color>의 <color=#3487e0>계급</color> <color=#f26c1c>+1</color>.\n\n<color=#3487e0>계급</color>이 <color=#f26c1c>3급</color>에 도달한 후, 매 전체턴 시작 시 자신은 해당 <color=#3487e0>양철 호위대</color> 보유자의 모든 <color=#3487e0>공훈</color> 스택을 소모하며, 소모한 <color=#f26c1c>1스택</color>마다 이번 턴에 자신이 주는 연소 피해 <color=#f26c1c>+6%</color>, 치명피해 <color=#f26c1c>+6%</color>, 최대 <color=#f26c1c>+48%</color>.",
+        "description_sha256": "f7739f9e3c250423b0121107afedca9d95ccedc6ea4057779afc3f6dd1571f46"
+      },
+      "921064": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "액티브 스킬 <color=#3487e0>쾌감 트리거</color> 사용 후, 모든 아군 <color=#3487e0>실체 소환물</color>에게 <color=#3487e0>쾌감 트리거</color>를 시전한다.\n\n아군 유닛이 <color=#3487e0>자극제</color> 효과를 얻을 시, <color=#3487e0>아리오스</color>가 <color=#3487e0>광적 희열</color> <color=#f26c1c>1스택</color>을 <color=#f26c1c>3턴</color>간 얻는다. 최대 중첩 <color=#f26c1c>6스택</color>.\n\n<color=#3487e0>자극제</color> 효과를 보유한 아군 유닛이 치료를 받으면, 그 아군에게 <color=#3487e0>적시기Ⅰ</color> 효과를 <color=#f26c1c>2턴</color>간 부여한다.",
+        "description_sha256": "5af1b3dcc262287a1504dd8174a2de47516cd85404ac40fef9666552234d7b82"
+      },
+      "921065": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "자신이 부여하는 <color=#3487e0>보호막</color> 효과 <color=#f26c1c>+80%</color>.\n\n<color=#3487e0>혹한 보호막</color> 효과 강화: <color=#42cce0>빙결 피해</color>를 줄 때, 주는 피해 및 치명피해 증가에 필요한 보호막 수치가 <color=#f26c1c>500</color>으로 감소한다.\n아군 <color=#3487e0>혹한 보호막</color> 보유자가 <color=#42cce0>빙결 피해</color>를 줄 때, 대상의 방어력을 <color=#f26c1c>15%</color> 무시한다.\n\n<color=#3487e0>액화질소 가시</color> 효과 강화: 앨바가 공격 시, 보호막 누적 흡수량에 기반한 피해 계수가 2배로 증가한다.",
+        "description_sha256": "08dfc957720ed1bf88fb71f0ad1f8a1f34720656ba9ef273f80fa3724c1b4570"
+      }
+    },
+    "support_combat": {
+      "50006011": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#f26c1c>외곽 전장 1</color> 또는 핵심 전장의 적 하나를 중심으로 <color=#f26c1c>주위 반경 5칸 내</color>의 모든 적 대상에게 <color=#3487e0>멜트다운 지시</color> 효과를 <color=#f26c1c>2개 전체턴</color> 동안 부여한다.\n\n핵심 전장의 적 유닛에게는 더 큰 피해를 주며, 외곽 전장의 모든 적 유닛이 쓰러지면 자신이 주는 피해가 증가한다.",
+        "guards": [
+          "50fc1c0fc4ac99d43698830e347a01c22dc328aa222ce9c32480ebf274106a7a"
+        ]
+      },
+      "50006021": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#f26c1c>외곽 전장 1</color> 또는 핵심 전장의 적 하나를 중심으로 <color=#f26c1c>주위 반경 5칸 내</color>의 모든 적 대상에게 <color=#3487e0>멜트다운 지시</color> 효과를 <color=#f26c1c>2개 전체턴</color> 동안 부여한다.\n\n핵심 전장의 적 유닛에게는 더 큰 피해를 주며, 외곽 전장의 모든 적 유닛이 쓰러지면 자신이 주는 피해가 증가한다.",
+        "guards": [
+          "2d9e241600e71c0a68134d6e47229a0ecd17247b799375af7d193aa004d26658"
+        ]
+      },
+      "50006031": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#f26c1c>외곽 전장 1</color> 또는 핵심 전장의 적 하나를 중심으로 <color=#f26c1c>주위 반경 5칸 내</color>의 모든 적 대상에게 <color=#3487e0>멜트다운 지시</color> 효과를 <color=#f26c1c>2개 전체턴</color> 동안 부여한다.\n\n핵심 전장의 적 유닛에게는 더 큰 피해를 주며, 외곽 전장의 모든 적 유닛이 쓰러지면 자신이 주는 피해가 증가한다.",
+        "guards": [
+          "0bfe0f60babd020e9cbec307dab75bcf75d9509bc8b213418103cd58ce0efff1"
+        ]
+      },
+      "50006041": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#f26c1c>외곽 전장 1</color> 또는 핵심 전장의 적 하나를 중심으로 <color=#f26c1c>주위 반경 5칸 내</color>의 모든 적 대상에게 <color=#3487e0>멜트다운 지시</color> 효과를 <color=#f26c1c>2개 전체턴</color> 동안 부여한다.\n\n핵심 전장의 적 유닛에게는 더 큰 피해를 주며, 외곽 전장의 모든 적 유닛이 쓰러지면 자신이 주는 피해가 증가한다.",
+        "guards": [
+          "5dc701eeade5318392a1278626aa01bfea0fa67f55ea8883e9bce96b775a7766"
+        ]
+      },
+      "50006051": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "<color=#f26c1c>외곽 전장 1</color> 또는 핵심 전장의 적 하나를 중심으로 <color=#f26c1c>주위 반경 5칸 내</color>의 모든 적 대상에게 <color=#3487e0>멜트다운 지시</color> 효과를 <color=#f26c1c>2개 전체턴</color> 동안 부여한다.\n\n핵심 전장의 적 유닛에게는 더 큰 피해를 주며, 외곽 전장의 모든 적 유닛이 쓰러지면 자신이 주는 피해가 증가한다.",
+        "guards": [
+          "697781ddef5295d2f3a01b4f0891cb018aef33ef25751dc1c42d9895d15c6cc8"
+        ]
+      },
+      "50007013": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, <color=#f26c1c>외곽 전장 1</color>에서 체력이 가장 높은 적 대상 2개에게 <color=#3487e0>좌표 교정</color> 효과를 <color=#f26c1c>1턴</color> 동안 부여하고, <color=#f26c1c>750 + 대열 강도 25%</color> 물리 피해를 준다.\n또한 핵심 전장에서 체력이 가장 높은 적 대상 하나에게<color=#3487e0>약점 표식</color> 효과를 <color=#f26c1c>1턴</color> 동안 부여한다.\n\n핵심 전장의 적 유닛에게 주는 피해가 증가하며, 외곽 전장의 모든 적 유닛이 쓰러지면 자신이 주는 피해가 증가한다.",
+        "guards": [
+          "6db87af4fdfefb023d4a791bba87741d3d204e2cfdd9f69fe1fd86f29655f551"
+        ]
+      },
+      "50007023": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "턴 시작 시, <color=#f26c1c>외곽 전장 1</color>에서 체력이 가장 높은 적 대상 2개에게 <color=#3487e0>좌표 교정</color> 효과를 <color=#f26c1c>1턴</color> 동안 부여하고, <color=#f26c1c>750 + 대열 강도 25%</color> 물리 피해를 준다.\n또한 핵심 전장에서 체력이 가장 높은 적 대상 하나에게<color=#3487e0>약점 표식</color> 효과를 <color=#f26c1c>1턴</color> 동안 부여한다.\n\n핵심 전장의 적 유닛에게 주는 피해가 증가하며, 외곽 전장의 모든 적 유닛이 쓰러지면 자신이 주는 피해가 증가한다.",
+        "guards": [
+          "6b43cc378f5526a6d4313a9fedfe87e3f9e3177f68ac5d343df2286200895336"
+        ]
+      },
+      "50008081": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "무장지원팀 행동 종료 시, <color=#f26c1c>외곽 전장 1</color> 또는 핵심 전장에서 체력이 가장 높은 적 대상을 선택하여 해당 대상 및 <color=#f26c1c>주위 반경 3칸 내</color>의 모든 적 유닛에게 <color=#f26c1c>925 + 대열 강도 90%</color> 범위 물리 피해를 준다.\n모든 에너지를 소모하며, 소모한 에너지 <color=#f26c1c>1점</color>마다 주는 피해 <color=#f26c1c>+5%</color>, 최대 <color=#f26c1c>+25%</color>.\n\n<color=#f26c1c>외곽 전장 1</color> 또는 핵심 전장의 적 대상을 공격하기 전, 대상에게 <color=#3487e0>쇄갑 선율</color> 효과를 <color=#f26c1c>2개 전체턴</color> 동안 부여한다.\n\n핵심 전장의 적 유닛에게 주는 피해가 증가하며, 외곽 전장의 모든 적 유닛이 쓰러지면 자신이 주는 피해가 증가한다.",
+        "guards": [
+          "10a2c7e65460bc566ab613931d78b7060094531d27745db78ae75ccf9912c191"
+        ]
+      },
+      "50008082": {
+        "basis": "rc97_reviewed_display",
+        "description_ko": "무장지원팀 행동 종료 시, <color=#f26c1c>외곽 전장 1</color> 또는 핵심 전장에서 체력이 가장 높은 적 대상을 선택하여 해당 대상 및 <color=#f26c1c>주위 반경 3칸 내</color>의 모든 적 유닛에게 <color=#f26c1c>925 + 대열 강도 90%</color> 범위 물리 피해를 준다.\n모든 에너지를 소모하며, 소모한 에너지 <color=#f26c1c>1점</color>마다 주는 피해 <color=#f26c1c>+5%</color>, 최대 <color=#f26c1c>+25%</color>.\n\n<color=#f26c1c>외곽 전장 1</color> 또는 핵심 전장의 적 대상을 공격하기 전, 대상에게 <color=#3487e0>쇄갑 선율</color> 효과를 <color=#f26c1c>2개 전체턴</color> 동안 부여한다.\n\n핵심 전장의 적 유닛에게 주는 피해가 증가하며, 외곽 전장의 모든 적 유닛이 쓰러지면 자신이 주는 피해가 증가한다.",
+        "guards": [
+          "9868b3cbf51a1b9b223d7d4d9d12e1f73f85edceb9660ad0a67546228c102760"
+        ]
+      }
+    },
+    "support_special": {
+      "2211401:1": {
+        "basis": "screen_observation",
+        "guards": [
+          "c8fbf7a9b8860078a08d06e0501b0ab062289106d19ff1c74ab8451a3009a64e"
+        ],
+        "lines": [
+          "공격·방어·체력 보너스 각각 +2.5%",
+          "전속성 증폭 +75",
+          "경량화 프로토콜 III · Lv.1",
+          "권총 인형이 주는 피해 +5%.",
+          "임의의 위상 타일 위에 있을 시, 주는 피해 또는 치료 +5%."
+        ]
+      },
+      "2211401:2": {
+        "basis": "upgrade_preview",
+        "guards": [
+          "a6595b33917d88bd08b3af6460c460a277105394992b4c5e1ae45c6d5f246a25"
+        ],
+        "lines": [
+          "공격·방어·체력 보너스 각각 +2.6%",
+          "전속성 증폭 +80",
+          "경량화 프로토콜 III · Lv.2",
+          "권총 인형이 주는 피해 +5.3%.",
+          "임의의 위상 타일 위에 있을 시, 주는 피해 또는 치료 +6%."
+        ]
+      },
+      "2211503:2": {
+        "basis": "screen_observation",
+        "guards": [
+          "12e25334768576d0eef1bb0c259a7b727689f11c7a5c6a995ba49bcb0d213027"
+        ],
+        "lines": [
+          "공격·방어·체력 보너스 각각 +2.7%",
+          "전속성 증폭 +160",
+          "화력 재구성 IV · Lv.2",
+          "인형이 주는 피해 +5.3%.",
+          "약점 공격 시 주는 피해 +8%.",
+          "연소, 빙결 및 그 파생계 타일 위에 있는 목표 공격 시 주는 피해 +11%.",
+          "해당 목표가 어떠한 위상 타일 위에도 있지 않을 경우 주는 물리 피해 +5.5%."
+        ]
+      },
+      "2211506:1": {
+        "basis": "screen_observation",
+        "guards": [
+          "49d1df61d8e751e3148dd78107931c4b5c9a98c450e286049736e212b98fe23d"
+        ],
+        "lines": [
+          "공격·방어·체력 보너스 각각 +2.5%",
+          "전속성 증폭 +150",
+          "영거리 접촉 IV · Lv.1",
+          "인형이 주는 피해 +5%.",
+          "아군 유닛이 피해를 1회 줄 때마다 다음 피해 +2%, 최대 +10%, 1턴간 지속.",
+          "연소, 탁류 및 그 파생계 타일 위에 있는 목표 공격 시 주는 피해 +10%.",
+          "해당 목표가 어떠한 위상 타일 위에도 있지 않을 경우 주는 물리 피해 +5%."
+        ]
+      },
+      "2211506:2": {
+        "basis": "upgrade_preview",
+        "guards": [
+          "1c96667acce37232b189e27d578c61345e46b90f1a9facf63f4737dfad30a74e"
+        ],
+        "lines": [
+          "공격·방어·체력 보너스 각각 +2.7%",
+          "전속성 증폭 +160",
+          "영거리 접촉 IV · Lv.2",
+          "인형이 주는 피해 +5.3%.",
+          "아군 유닛이 피해를 1회 줄 때마다 다음 피해 +2.2%, 최대 +11%, 1턴간 지속.",
+          "연소, 탁류 및 그 파생계 타일 위에 있는 목표 공격 시 주는 피해 +11%.",
+          "해당 목표가 어떠한 위상 타일 위에도 있지 않을 경우 주는 물리 피해 +5.5%."
+        ]
+      },
+      "2211404:1": {
+        "basis": "screen_observation",
+        "lines": [
+          "공격 보너스 +2.5%",
+          "체력 보너스 +2.5%",
+          "방어 보너스 +2.5%",
+          "전속성 증폭 +75",
+          "저격소총 인형이 주는 피해 +5%.",
+          "아군 유닛이 명중한 목표가 보유한 위상 약점 하나마다 주는 피해 +3%, 최대 +9%."
+        ],
+        "guards": [
+          "a043ea7399c8bc724c5f74f10fc89310f8dc11fe29ff1385111d97a3ba453c28"
+        ]
+      },
+      "2211404:3": {
+        "basis": "screen_observation",
+        "lines": [
+          "공격 보너스 +2.7%",
+          "체력 보너스 +2.7%",
+          "방어 보너스 +2.7%",
+          "전속성 증폭 +85",
+          "저격소총 인형이 주는 피해 +5.6%.",
+          "아군 유닛이 명중한 목표가 보유한 위상 약점 하나마다 주는 피해 +3.6%, 최대 +10.8%."
+        ],
+        "guards": [
+          "76d2057796466df3e33a56e6d9ae27468a5527d2202cee81abf48810165a84cf"
+        ]
+      }
+    }
+  },
+  "schema": "gf2-reviewed-rules-1",
+  "source_revision": "GF2Tools 2.0.0-RC97; API R29 Table 1216453; controlled 20261127 sight III 1 to 3 observation"
+}

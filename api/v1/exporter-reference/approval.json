@@ -14,5 +14,7 @@
   "review_sha256": "56a897a47de3badafa01c398b8b40a83d8f30bb776085ebfe55fb0d974604907",
   "changed_tables": [
     "static_tables/item_reference.csv"
-  ]
+  ],
+  "validation_mode": "automatic",
+  "exporter_validator": "1.6.1-RC9"
 }
