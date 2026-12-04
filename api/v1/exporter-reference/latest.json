@@ -1,7 +1,7 @@
 {
   "schema": "gf2-reference-csv-1",
   "reference_sha256": "9ade73e743e74185d8de9fa71124e2a30235b18060c4dde0d309630d4d0aa3f2",
-  "file": "gf2-reference-9ade73e743e74185d8de9fa71124e2a30235b18060c4dde0d309630d4d0aa3f2.zip",
+  "file": "pack.zip",
   "sha256": "1c4b5263a82fbfe0fe6d1df55d904741d7a81fc3bb1fb7057c7ecdda27097b8c",
   "bytes": 432933,
   "account_contract": 35
