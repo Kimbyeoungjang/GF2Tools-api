@@ -1,1 +1,562 @@
-{"openapi":"3.0.3","info":{"title":"GFL2 Static Data API","version":"table.1216453.12","description":"Girls' Frontline 2 read-only static data for GitHub Pages. This exported OpenAPI document intentionally excludes localhost-only search/management routes."},"servers":[{"url":"./","description":"GitHub Pages static API"}],"tags":[{"name":"정적 API","description":"GitHub Pages에서 제공되는 JSON endpoint"},{"name":"번들","description":"압축 데이터 번들"},{"name":"이미지","description":"이미지 조회"}],"paths":{"/api/v1/account_reference.json":{"get":{"tags":["정적 API"],"summary":"계정 계산용 정적 기준 데이터","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/manifest.json":{"get":{"tags":["정적 API"],"summary":"Manifest","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/dolls.json":{"get":{"tags":["정적 API"],"summary":"인형 데이터","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/weapons.json":{"get":{"tags":["정적 API"],"summary":"무기 데이터","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/unique_keys.json":{"get":{"tags":["정적 API"],"summary":"고유키","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/common_keys.json":{"get":{"tags":["정적 API"],"summary":"공용키","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/expansion_keys.json":{"get":{"tags":["정적 API"],"summary":"도약키","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/combined_keys.json":{"get":{"tags":["정적 API"],"summary":"결합키","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/remolding.json":{"get":{"tags":["정적 API"],"summary":"리몰딩 속성","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/weapon_part_effects.json":{"get":{"tags":["정적 API"],"summary":"무기 파츠 효과","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/weapon_part_power_map.json":{"get":{"tags":["정적 API"],"summary":"무기 파츠 효과 매핑","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/weapon_part_types.json":{"get":{"tags":["정적 API"],"summary":"무기 파츠 타입","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/item_ranks.json":{"get":{"tags":["정적 API"],"summary":"아이템 등급","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/unclassified_polarity_plans.json":{"get":{"tags":["정적 API"],"summary":"미분류 ModPolarityPlan","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/game_config.json":{"get":{"tags":["정적 API"],"summary":"게임 설정","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/game_version.json":{"get":{"tags":["정적 API"],"summary":"게임 버전","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/images.json":{"get":{"tags":["정적 API"],"summary":"이미지 인덱스","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/image_catalog.json":{"get":{"tags":["정적 API"],"summary":"이미지 메타데이터","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/asset_coverage.json":{"get":{"tags":["정적 API"],"summary":"이미지 연결 현황","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/bundles.json":{"get":{"tags":["정적 API"],"summary":"번들 정보","description":"GitHub Pages 정적 JSON.","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/reviewed-rules/latest.json":{"get":{"tags":["정적 API"],"summary":"검토 규칙 버전","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/reviewed-rules/versions/69a5f78bc58a9b5beac95a532fbec31125e8002931450d682134442eb00a6d56/index.json":{"get":{"tags":["정적 API"],"summary":"검토 규칙 인덱스","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/reviewed-rules/versions/69a5f78bc58a9b5beac95a532fbec31125e8002931450d682134442eb00a6d56/reviewed_rules.json":{"get":{"tags":["정적 API"],"summary":"검토 규칙 데이터","responses":{"200":{"description":"JSON","content":{"application/json":{}}}}}},"/api/v1/bundles/core-data-table.1216453.12.json.gz":{"get":{"tags":["번들"],"summary":"권장: 핵심 데이터 gzip 1회 동기화","responses":{"200":{"description":"gzip","content":{"application/gzip":{}}}}}},"/api/v1/bundles/core-data-table.1216453.12.zip":{"get":{"tags":["번들"],"summary":"핵심 데이터 ZIP 호환본","responses":{"200":{"description":"zip","content":{"application/zip":{}}}}}}}}
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "GFL2 Static Data API",
+    "version": "table.1216453.12",
+    "description": "Girls' Frontline 2 read-only static data for GitHub Pages. This exported OpenAPI document intentionally excludes localhost-only search/management routes."
+  },
+  "servers": [
+    {
+      "url": "./",
+      "description": "GitHub Pages static API"
+    }
+  ],
+  "tags": [
+    {
+      "name": "정적 API",
+      "description": "GitHub Pages에서 제공되는 JSON endpoint"
+    },
+    {
+      "name": "번들",
+      "description": "압축 데이터 번들"
+    },
+    {
+      "name": "이미지",
+      "description": "이미지 조회"
+    }
+  ],
+  "paths": {
+    "/api/v1/account_reference.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "계정 계산용 정적 기준 데이터",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/manifest.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "Manifest",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dolls.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "인형 데이터",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapons.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "무기 데이터",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/unique_keys.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "고유키",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/common_keys.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "공용키",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/expansion_keys.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "도약키",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/combined_keys.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "결합키",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/remolding.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "리몰딩 속성",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_effects.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "무기 파츠 효과",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_power_map.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "무기 파츠 효과 매핑",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/weapon_part_types.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "무기 파츠 타입",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/item_ranks.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "아이템 등급",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/unclassified_polarity_plans.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "미분류 ModPolarityPlan",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/game_config.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "게임 설정",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/game_version.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "게임 버전",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/images.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "이미지 인덱스",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/image_catalog.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "이미지 메타데이터",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/asset_coverage.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "이미지 연결 현황",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "번들 정보",
+        "description": "GitHub Pages 정적 JSON.",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reviewed-rules/latest.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "검토 규칙 버전",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reviewed-rules/versions/69a5f78bc58a9b5beac95a532fbec31125e8002931450d682134442eb00a6d56/index.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "검토 규칙 인덱스",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reviewed-rules/versions/69a5f78bc58a9b5beac95a532fbec31125e8002931450d682134442eb00a6d56/reviewed_rules.json": {
+      "get": {
+        "tags": [
+          "정적 API"
+        ],
+        "summary": "검토 규칙 데이터",
+        "responses": {
+          "200": {
+            "description": "JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/core-data-table.1216453.12.json.gz": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "권장: 핵심 데이터 gzip 1회 동기화",
+        "responses": {
+          "200": {
+            "description": "gzip",
+            "content": {
+              "application/gzip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/core-data-table.1216453.12.zip": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "핵심 데이터 ZIP 호환본",
+        "responses": {
+          "200": {
+            "description": "zip",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/ui-assets-46fd9ed474d3e17414a3283ffd1e83a8d8b1906bfba241602231c8ec30ad79d1.zip": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "이미지 압축 묶음",
+        "responses": {
+          "200": {
+            "description": "zip",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/ui-assets-5cbfa0d5bc3b1dcd5e50fdb739e7dbb65571fe4e96ad3c30a4885b82136e5940.zip": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "이미지 압축 묶음",
+        "responses": {
+          "200": {
+            "description": "zip",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/ui-assets-a16d170ef522ea31bde674d3bb603f16ae611db19668de83bbfe07012b36df8e.zip": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "이미지 압축 묶음",
+        "responses": {
+          "200": {
+            "description": "zip",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/ui-assets-b774c471cc04f0a097f02ec3e89188fc29c862a2e59774ea5c343e37e4ee530b.zip": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "이미지 압축 묶음",
+        "responses": {
+          "200": {
+            "description": "zip",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/ui-assets-7728390b70a1686879eb8c5a4c068572e0b10d00bc0b80b16722022823ad2813.zip": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "이미지 압축 묶음",
+        "responses": {
+          "200": {
+            "description": "zip",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/ui-assets-d77d93b028b05bfd7b43645de3a12e27c52d7c0faefd34f02c19d031a31ac019.zip": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "이미지 압축 묶음",
+        "responses": {
+          "200": {
+            "description": "zip",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/bundles/ui-assets-1cbcbd52d93e9a3dd90a22ff84a4d69daf4d995b78116dacd4755e4892312da5.zip": {
+      "get": {
+        "tags": [
+          "번들"
+        ],
+        "summary": "이미지 압축 묶음",
+        "responses": {
+          "200": {
+            "description": "zip",
+            "content": {
+              "application/zip": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}
